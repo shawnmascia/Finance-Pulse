@@ -15,7 +15,201 @@
       <itunes:email>shawn.mascia@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://shawnmascia.github.io/Finance-Pulse/cover.jpg"/>
-    <lastBuildDate>Tue, 01 Dec 2026 09:53:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:49:08 +0000</lastBuildDate>
+    <item>
+      <title>Finance Pulse - Dec 2, 2026</title>
+      <description><![CDATA[I now have strong, fresh, sourced material across all required domains. Let me compile both outputs carefully, surfacing angles genuinely new as of Wednesday, December 2, 2026, and not repeating framing, data, or contrarian angles from prior episodes.
+
+---
+
+## Finance Pulse | Wednesday, December 2, 2026
+
+**Bottom line: The macro story has pivoted from "is December ninth happening" to "what does the dot plot do to 2027 planning" -- with a new gov.house model now projecting an eighty-three percent chance at December ninth followed by fifty-two percent in January and eighty-three percent in March, implying a potential four-point-fifty to four-point-seventy-five percent terminal range that breaks every bank NII model built this summer; simultaneously, Vice Chair Bowman's December first testimony confirmed year-end Basel III Endgame finalization, moving capital planning from "wait-and-see" to "execute now," and the CFO AI story is shifting from deployment counts to sequencing discipline -- with AP automation proving to be the production-ready entry point that unlocks FP&A and treasury automation in a defined multi-step pattern that banks can now follow.**
+
+---
+
+### Top Takeaways
+
+1. The gov.house model gives December ninth an eighty-three percent hike probability, followed by fifty-two percent for January twenty-seventh and eighty-three percent for March seventeenth -- a step-pattern that implies the funds rate reaches four-point-fifty to four-point-seventy-five percent by mid-2027.
+
+2. Fed Vice Chair Bowman testified before the House Financial Services Committee on December first confirming the Fed intends to finalize Basel III Endgame capital requirements by end of December -- moving the rule from OIRA review into active execution planning for bank capital and treasury teams.
+
+3. October JOLTS job openings came in at seven-point-seven million -- above the seven-point-four million Dow Jones estimate -- while ISM Manufacturing for November landed at fifty-five-point-four, also beating the forecast of fifty-five-point-zero, compounding the Fed's tightening rationale heading into December ninth.
+
+4. In 2026, AI budgets at finance functions moved to operational technology capital allocation -- treated with the same rigor as ERP investments and headcount decisions -- marking a decisive shift from pilot curiosity to production discipline.
+
+5. Regions Financial is guiding to a Q4 2026 NIM of approximately three-point-seventy percent, with NII expected to increase one to two percent versus Q3, and deposit cost management remaining disciplined -- with terminal rising rate beta guided to mid-to-high thirties percent.
+
+---
+
+### Key Themes
+
+**Theme 1 (New): The 2027 Rate Path Is Now the Real CFO Planning Problem**
+
+December ninth is no longer the question. CME FedWatch now projects roughly one hundred percent probability of a hike at December ninth, seventy-five-point-four percent for January 2027, and roughly one hundred percent for March 2027. BofA estimates the funds rate will hit four-point-fifty to four-point-seventy-five percent after three consecutive twenty-five basis point hikes in December, January, and March, with potential for additional increases that could see the target range reach five percent. This is a qualitatively different planning problem than any episode this year has addressed: bank CFOs building the 2027 annual plan this month must now incorporate a scenario where rates are still rising into the second quarter, potentially reversing the deposit cost progress many banks have only recently locked in.
+
+**Theme 2 (Evolving): Basel III Endgame Moves From OIRA Queue to Finalization Clock**
+
+The OIRA submission was covered in prior episodes. What is new today is the confirmation of a year-end finalization deadline. The finalized package is expected to include significant modifications from the original July 2023 proposal, and the testimony signals a unified front among the Fed, FDIC, and OCC as the calendar year closes. The March 2026 reproposal delivers net capital relief of about eighty-seven-point-seven billion dollars versus the nineteen percent capital increase originally proposed, with implementation beginning in 2027. For CFOs, finalization within weeks means capital modeling, RWA planning, and buyback frameworks need to move from scenario analysis to executable plans in December.
+
+**Theme 3 (New): AI Deployment Sequencing -- The Order Now Matters More Than the Hype**
+
+The emerging production pattern for AI in finance follows a defined sequence: AP automation deploys first due to high volume, clear rules, and measurable baseline metrics; reconciliation and close automation follows as AP success builds organizational confidence; FP&A forecast refresh automates once operational data quality improves through AP and close automation. This is the first materially specific sequencing map to emerge from actual deployments. In one deployment, a finance insight agent automated more than ninety percent of business intelligence work in nine months, compressing a transformation that previously took three years; today, as much as eighty percent of FP&A work is still spent extracting and packaging data and performing simple calculations. Banks that jump to FP&A automation without completing AP and close foundations are the ones most likely to generate the untracked costs cited in prior Bain survey data.
+
+---
+
+### Banking Finance-Function
+
+Regions Financial reported a NIM of three-point-sixty-eight percent for Q3, up two basis points sequentially, and is guiding toward three-point-seventy percent for Q4 -- a narrow band that shows deposit cost discipline is working, but also that rate-sensitive asset repricing alone is not dramatically expanding margin. At the Barclays Global Financial Services Conference, KeyCorp CFO Clark Khayat raised 2026 revenue guidance to approximately eight percent growth, citing resilient client activity and strong loan growth. Citizens Financial Group expects 2026 NII growth above its initial ten-to-twelve percent target, with fee income tracking toward the upper end of its six-to-eight percent range.
+
+The M&A consolidation story remains less dramatic than expected. The wave of consolidation many expected when Trump returned to office has not materialized -- the value of North American bank mergers actually fell by more than half to thirty-point-one billion dollars in the first six months of 2026 compared to the year-earlier period, according to EY data.
+
+---
+
+### Regulatory Radar
+
+The Basel III Endgame finalization clock is now measured in weeks, not quarters. Based on the agencies' own estimates, CET1 capital requirements would fall by roughly four-point-eight percent for the largest global systemically important banks and around five-point-two percent for regional banks in Categories III and IV. Finalization of the Basel III rules should provide long-sought certainty about US capital requirements, facilitating bank capital and long-term strategic planning. For finance transformation consultants, the finalization event creates immediate demand: capital planning models, stress test frameworks, and RWA reporting tools all need recalibration to reflect the new numbers, and that work cannot wait for January.
+
+ISM Services PMI for November is due Thursday, December third, with consensus expectations pointing to a slight increase to fifty-four-point-six, from fifty-four-point-five in October -- a reading that, combined with Monday's JOLTS beat and today's Manufacturing PMI upside, would give the Fed a clean "tighten" data trifecta heading into December ninth.
+
+---
+
+### AI in Finance
+
+The key development today is the emergence of a proven deployment sequence backed by real production data. Treasury functions are using agentic AI to optimize cash positioning across bank accounts and currencies, automate payment scheduling based on real-time liquidity data, and flag anomalies in cash flows. HPE's finance team is deploying agentic AI in treasury following successful AP and AR pilots -- a sequencing pattern that reflects logical expansion as organizational confidence grows.
+
+Datarails launched FinanceOS in March 2026, described as the governed foundation that connects financial data, business logic, workflows, applications, and AI across the Office of the CFO. This is the platform-layer play that sits beneath agent deployments and directly competes with the data foundation layers being built in OneStream, Oracle, and Workday -- and is now a named purchasing decision at mid-market and super-regional banks.
+
+For bank CFOs, the CFO agenda connection is direct: organizations report ninety-nine percent operational efficiency improvement in some agentic finance deployments, and the strongest ROI signal is FP&A automation -- with thirty to fifty percent faster planning cycles and a structural shift from annual budgeting to continuous rolling forecasts within twelve months of deployment.
+
+Gartner reports that fifty-seven percent of finance teams are already implementing or planning agentic AI in 2026. The governance gap identified in prior episodes remains -- but the more actionable story today is that banks not following the AP-to-close-to-FP&A sequencing are generating technical debt in their AI programs that will delay ROI.
+
+---
+
+### CFO Agenda, FP&A, and Transformation Signals
+
+Three distinct demand signals are converging this week for bank finance transformation buyers:
+
+1. **Basel III finalization by year-end** creates immediate demand for capital reporting reconfiguration, stress testing framework updates, and RWA calculation tool upgrades -- a narrow, high-urgency window.
+
+2. **The 2027 multi-hike rate path** means every bank's NII model, deposit pricing playbook, and funding mix strategy needs a formal re-plan before the year closes. CFOs who built 2027 budgets assuming a flat-to-declining rate environment in H2 2027 are already working from the wrong baseline.
+
+3. **AI sequencing discipline** is the new purchasing criterion replacing "do you have an AI strategy." CFOs who moved AI-powered financial automation from discretionary innovation funds to mandatory operational technology budgets early secured multi-year commitments and faster deployment timelines. Banks still treating AI as a pilot budget item are behind peers who have already locked in multi-year deployment roadmaps.
+
+---
+
+### Contrarian Insight
+
+The consensus is celebrating the Basel III capital relief as an unconditional win for banks. The contrarian read for CFOs: finalization of the Basel III rules provides long-sought certainty about US capital requirements that should facilitate strategic planning, but that certainty now exposes a different risk -- banks that managed capital conservatively in anticipation of the original nineteen percent increase now have excess CET1 that boards will immediately pressure management to deploy via buybacks or M&A. With North American bank M&A already falling by more than half in the first half of 2026, the buyback path is easier but reduces the balance sheet capacity banks will need if the rate cycle extends toward five percent. The CFO who accelerates buybacks immediately on Basel relief and then faces a funding squeeze in mid-2027 will have used the same event twice as a problem.
+
+---
+
+### Client Conversation Hooks
+
+1. **"Your 2027 annual plan was probably built on the wrong rate path."** With CME markets pricing one hundred percent for December, seventy-five percent for January, and one hundred percent for March, the terminal rate debate has moved to whether we see five percent. Does your NII model have a scenario where rates are still rising in Q2 2027 -- and have your deposit cost assumptions been updated to match?
+
+2. **"Basel III finalization this month is a forcing function, not just a headline."** Year-end finalization means RWA calculations, capital planning tools, and stress test frameworks need recalibration in December -- not January. Which systems in your finance stack were built on the original nineteen percent increase assumption, and how quickly can you re-run the numbers on eighty-seven-point-seven billion in net relief?
+
+3. **"Your AI sequencing order is your ROI order."** The production evidence now shows that banks deploying agentic AI out of sequence -- jumping to FP&A automation before AP and close foundations are built -- are generating untracked costs and delayed returns. Can you map your bank's current deployment against the AP-to-close-to-FP&A production sequence, and identify where you are drifting off the path that actually delivers?]]></description>
+      <itunes:summary>I now have strong, fresh, sourced material across all required domains. Let me compile both outputs carefully, surfacing angles genuinely new as of Wednesday, December 2, 2026, and not repeating framing, data, or contrarian angles from prior episodes.
+
+---
+
+## Finance Pulse | Wednesday, December 2, 2026
+
+**Bottom line: The macro story has pivoted from &quot;is December ninth happening&quot; to &quot;what does the dot plot do to 2027 planning&quot; -- with a new gov.house model now projecting an eighty-three percent chance at December ninth followed by fifty-two percent in January and eighty-three percent in March, implying a potential four-point-fifty to four-point-seventy-five percent terminal range that breaks every bank NII model built this summer; simultaneously, Vice Chair Bowman&#x27;s December first testimony confirmed year-end Basel III Endgame finalization, moving capital planning from &quot;wait-and-see&quot; to &quot;execute now,&quot; and the CFO AI story is shifting from deployment counts to sequencing discipline -- with AP automation proving to be the production-ready entry point that unlocks FP&amp;A and treasury automation in a defined multi-step pattern that banks can now follow.**
+
+---
+
+### Top Takeaways
+
+1. The gov.house model gives December ninth an eighty-three percent hike probability, followed by fifty-two percent for January twenty-seventh and eighty-three percent for March seventeenth -- a step-pattern that implies the funds rate reaches four-point-fifty to four-point-seventy-five percent by mid-2027.
+
+2. Fed Vice Chair Bowman testified before the House Financial Services Committee on December first confirming the Fed intends to finalize Basel III Endgame capital requirements by end of December -- moving the rule from OIRA review into active execution planning for bank capital and treasury teams.
+
+3. October JOLTS job openings came in at seven-point-seven million -- above the seven-point-four million Dow Jones estimate -- while ISM Manufacturing for November landed at fifty-five-point-four, also beating the forecast of fifty-five-point-zero, compounding the Fed&#x27;s tightening rationale heading into December ninth.
+
+4. In 2026, AI budgets at finance functions moved to operational technology capital allocation -- treated with the same rigor as ERP investments and headcount decisions -- marking a decisive shift from pilot curiosity to production discipline.
+
+5. Regions Financial is guiding to a Q4 2026 NIM of approximately three-point-seventy percent, with NII expected to increase one to two percent versus Q3, and deposit cost management remaining disciplined -- with terminal rising rate beta guided to mid-to-high thirties percent.
+
+---
+
+### Key Themes
+
+**Theme 1 (New): The 2027 Rate Path Is Now the Real CFO Planning Problem**
+
+December ninth is no longer the question. CME FedWatch now projects roughly one hundred percent probability of a hike at December ninth, seventy-five-point-four percent for January 2027, and roughly one hundred percent for March 2027. BofA estimates the funds rate will hit four-point-fifty to four-point-seventy-five percent after three consecutive twenty-five basis point hikes in December, January, and March, with potential for additional increases that could see the target range reach five percent. This is a qualitatively different planning problem than any episode this year has addressed: bank CFOs building the 2027 annual plan this month must now incorporate a scenario where rates are still rising into the second quarter, potentially reversing the deposit cost progress many banks have only recently locked in.
+
+**Theme 2 (Evolving): Basel III Endgame Moves From OIRA Queue to Finalization Clock**
+
+The OIRA submission was covered in prior episodes. What is new today is the confirmation of a year-end finalization deadline. The finalized package is expected to include significant modifications from the original July 2023 proposal, and the testimony signals a unified front among the Fed, FDIC, and OCC as the calendar year closes. The March 2026 reproposal delivers net capital relief of about eighty-seven-point-seven billion dollars versus the nineteen percent capital increase originally proposed, with implementation beginning in 2027. For CFOs, finalization within weeks means capital modeling, RWA planning, and buyback frameworks need to move from scenario analysis to executable plans in December.
+
+**Theme 3 (New): AI Deployment Sequencing -- The Order Now Matters More Than the Hype**
+
+The emerging production pattern for AI in finance follows a defined sequence: AP automation deploys first due to high volume, clear rules, and measurable baseline metrics; reconciliation and close automation follows as AP success builds organizational confidence; FP&amp;A forecast refresh automates once operational data quality improves through AP and close automation. This is the first materially specific sequencing map to emerge from actual deployments. In one deployment, a finance insight agent automated more than ninety percent of business intelligence work in nine months, compressing a transformation that previously took three years; today, as much as eighty percent of FP&amp;A work is still spent extracting and packaging data and performing simple calculations. Banks that jump to FP&amp;A automation without completing AP and close foundations are the ones most likely to generate the untracked costs cited in prior Bain survey data.
+
+---
+
+### Banking Finance-Function
+
+Regions Financial reported a NIM of three-point-sixty-eight percent for Q3, up two basis points sequentially, and is guiding toward three-point-seventy percent for Q4 -- a narrow band that shows deposit cost discipline is working, but also that rate-sensitive asset repricing alone is not dramatically expanding margin. At the Barclays Global Financial Services Conference, KeyCorp CFO Clark Khayat raised 2026 revenue guidance to approximately eight percent growth, citing resilient client activity and strong loan growth. Citizens Financial Group expects 2026 NII growth above its initial ten-to-twelve percent target, with fee income tracking toward the upper end of its six-to-eight percent range.
+
+The M&amp;A consolidation story remains less dramatic than expected. The wave of consolidation many expected when Trump returned to office has not materialized -- the value of North American bank mergers actually fell by more than half to thirty-point-one billion dollars in the first six months of 2026 compared to the year-earlier period, according to EY data.
+
+---
+
+### Regulatory Radar
+
+The Basel III Endgame finalization clock is now measured in weeks, not quarters. Based on the agencies&#x27; own estimates, CET1 capital requirements would fall by roughly four-point-eight percent for the largest global systemically important banks and around five-point-two percent for regional banks in Categories III and IV. Finalization of the Basel III rules should provide long-sought certainty about US capital requirements, facilitating bank capital and long-term strategic planning. For finance transformation consultants, the finalization event creates immediate demand: capital planning models, stress test frameworks, and RWA reporting tools all need recalibration to reflect the new numbers, and that work cannot wait for January.
+
+ISM Services PMI for November is due Thursday, December third, with consensus expectations pointing to a slight increase to fifty-four-point-six, from fifty-four-point-five in October -- a reading that, combined with Monday&#x27;s JOLTS beat and today&#x27;s Manufacturing PMI upside, would give the Fed a clean &quot;tighten&quot; data trifecta heading into December ninth.
+
+---
+
+### AI in Finance
+
+The key development today is the emergence of a proven deployment sequence backed by real production data. Treasury functions are using agentic AI to optimize cash positioning across bank accounts and currencies, automate payment scheduling based on real-time liquidity data, and flag anomalies in cash flows. HPE&#x27;s finance team is deploying agentic AI in treasury following successful AP and AR pilots -- a sequencing pattern that reflects logical expansion as organizational confidence grows.
+
+Datarails launched FinanceOS in March 2026, described as the governed foundation that connects financial data, business logic, workflows, applications, and AI across the Office of the CFO. This is the platform-layer play that sits beneath agent deployments and directly competes with the data foundation layers being built in OneStream, Oracle, and Workday -- and is now a named purchasing decision at mid-market and super-regional banks.
+
+For bank CFOs, the CFO agenda connection is direct: organizations report ninety-nine percent operational efficiency improvement in some agentic finance deployments, and the strongest ROI signal is FP&amp;A automation -- with thirty to fifty percent faster planning cycles and a structural shift from annual budgeting to continuous rolling forecasts within twelve months of deployment.
+
+Gartner reports that fifty-seven percent of finance teams are already implementing or planning agentic AI in 2026. The governance gap identified in prior episodes remains -- but the more actionable story today is that banks not following the AP-to-close-to-FP&amp;A sequencing are generating technical debt in their AI programs that will delay ROI.
+
+---
+
+### CFO Agenda, FP&amp;A, and Transformation Signals
+
+Three distinct demand signals are converging this week for bank finance transformation buyers:
+
+1. **Basel III finalization by year-end** creates immediate demand for capital reporting reconfiguration, stress testing framework updates, and RWA calculation tool upgrades -- a narrow, high-urgency window.
+
+2. **The 2027 multi-hike rate path** means every bank&#x27;s NII model, deposit pricing playbook, and funding mix strategy needs a formal re-plan before the year closes. CFOs who built 2027 budgets assuming a flat-to-declining rate environment in H2 2027 are already working from the wrong baseline.
+
+3. **AI sequencing discipline** is the new purchasing criterion replacing &quot;do you have an AI strategy.&quot; CFOs who moved AI-powered financial automation from discretionary innovation funds to mandatory operational technology budgets early secured multi-year commitments and faster deployment timelines. Banks still treating AI as a pilot budget item are behind peers who have already locked in multi-year deployment roadmaps.
+
+---
+
+### Contrarian Insight
+
+The consensus is celebrating the Basel III capital relief as an unconditional win for banks. The contrarian read for CFOs: finalization of the Basel III rules provides long-sought certainty about US capital requirements that should facilitate strategic planning, but that certainty now exposes a different risk -- banks that managed capital conservatively in anticipation of the original nineteen percent increase now have excess CET1 that boards will immediately pressure management to deploy via buybacks or M&amp;A. With North American bank M&amp;A already falling by more than half in the first half of 2026, the buyback path is easier but reduces the balance sheet capacity banks will need if the rate cycle extends toward five percent. The CFO who accelerates buybacks immediately on Basel relief and then faces a funding squeeze in mid-2027 will have used the same event twice as a problem.
+
+---
+
+### Client Conversation Hooks
+
+1. **&quot;Your 2027 annual plan was probably built on the wrong rate path.&quot;** With CME markets pricing one hundred percent for December, seventy-five percent for January, and one hundred percent for March, the terminal rate debate has moved to whether we see five percent. Does your NII model have a scenario where rates are still rising in Q2 2027 -- and have your deposit cost assumptions been updated to match?
+
+2. **&quot;Basel III finalization this month is a forcing function, not just a headline.&quot;** Year-end finalization means RWA calculations, capital planning tools, and stress test frameworks need recalibration in December -- not January. Which systems in your finance stack were built on the original nineteen percent increase assumption, and how quickly can you re-run the numbers on eighty-seven-point-seven billion in net relief?
+
+3. **&quot;Your AI sequencing order is your ROI order.&quot;** The production evidence now shows that banks deploying agentic AI out of sequence -- jumping to FP&amp;A automation before AP and close foundations are built -- are generating untracked costs and delayed returns. Can you map your bank&#x27;s current deployment against the AP-to-close-to-FP&amp;A production sequence, and identify where you are drifting off the path that actually delivers?</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 04:45:56 -0500</pubDate>
+      <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-12-02.mp3" length="7228844" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-02.mp3</guid>
+      <itunes:duration>7:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Finance Pulse - Dec 1, 2026</title>
       <description><![CDATA[Now I have comprehensive, fresh material across all required domains. Let me compile both outputs.
@@ -5860,190 +6054,6 @@ Banks have approximately two years to interpret the Basel III endgame rules, ass
       <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-09-15.mp3" length="6418989" type="audio/mpeg"/>
       <guid isPermaLink="false">2026-09-15.mp3</guid>
       <itunes:duration>6:41</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Finance Pulse - Sep 14, 2026</title>
-      <description><![CDATA[This is a rich set of sourced material. Today is Monday, September 14, 2026 -- the two-day FOMC meeting opens tomorrow. The freshest and most consequential development is that Polymarket's final pre-meeting board shows hike odds at 78.5%, a dramatic jump from the 75% range covered on September 11. The September 16 decision with updated dot plots lands Wednesday. The Basel III endgame story has moved from "comment period" to active finalization watch. The agentic AI deployment sequencing story is a genuinely new angle not yet covered. The dot plot at this meeting is particularly significant and underexplored. Let me now produce both parts.
-
----
-
-## Finance Pulse | Monday, September 14, 2026
-
-**Bottom line: The FOMC meeting opens tomorrow and markets have moved to near-certainty on a hike -- Polymarket's final pre-meeting board shows a twenty-five basis point move at seventy-eight point five percent -- but Wednesday's dot plot is the real prize: it will reveal whether the Committee signals a second hike in October or December, and that forward path matters far more for bank CFO planning than the hike itself.**
-
----
-
-### Top Takeaways
-
-1. The final pre-meeting Polymarket snapshot shows a twenty-five basis point hike at seventy-eight point five percent versus twenty point five percent hold, with one hundred thirty-six point seven million dollars in cumulative volume after the August CPI and PPI prints. This is the highest conviction pre-meeting read of the year and materially above the seventy-five percent framing from Thursday's episode.
-
-2. The September meeting is one of four per year that includes the Summary of Economic Projections and the dot plot of rate forecasts -- meaning Wednesday delivers not just a rate call but the Committee's own forward path through year-end and into 2027, the most consequential planning document a bank CFO will receive this quarter.
-
-3. The Basel III endgame reproposal -- which delivers net capital relief of approximately eighty-seven point seven billion dollars versus the original nineteen percent capital increase -- has finalization expected in late 2026 and implementation in 2027, meaning Q4 is now the active window for banks to align capital planning and technology investment roadmaps with the final rule.
-
-4. Industry research finds that forty-four percent of finance teams will use agentic AI in 2026, a more than six hundred percent increase from adoption levels of around six percent. The deployment sequencing story -- what banks are actually buying first versus what is still aspiration -- is the new angle.
-
----
-
-### Three Key Themes
-
-**Theme 1 (New): The Dot Plot as the Real Decision**
-The rate hike is nearly priced. What is not fully priced is the forward path. The two-day meeting runs September fifteenth through sixteenth and carries updated economic projections. The remaining 2026 FOMC meetings are October twenty-seventh through twenty-eighth and December eighth through ninth. A dot plot that signals a second hike at either of those meetings transforms the CFO's rate scenario from one move to a two-move sequence, with compounding effects on deposit repricing, wholesale funding costs, and the asset side of the balance sheet. The hike is a one-day event; the dot plot is a twelve-month planning input.
-
-**Theme 2 (Evolving): Basel III Endgame Moves from Comment Phase to Finalization Watch**
-The story has shifted. With comments due in June, the industry had a narrow window to shape rules that could define the capital landscape for years to come. That window is now closed. The agencies issued the reproposal on March nineteenth, twenty twenty-six, advancing it on a six-to-one Fed vote, with finalization expected in Q4 2026 and implementation beginning in 2027. The March twenty twenty-six proposals revisit Basel III endgame for the largest firms, introduce a separate approach for regional and smaller banks, and revise the GSIB surcharge framework. The CFO implication: capital modeling, RWA recalibration, and technology investment timelines all need to sync with a Q4 final rule. Banks that waited for finalization before committing to capital planning infrastructure now have weeks, not months, before the window closes.
-
-**Theme 3 (New): Agentic AI Deployment Sequencing -- What Banks Are Actually Buying**
-The adoption framing has matured past "are you piloting AI" to "which workflows did you deploy first and why." Across organizations deploying autonomous accounts payable automation and agentic AI in production, AP automation typically deploys first due to high volume, clear rules, and measurable baseline metrics; reconciliation and close automation follows as AP success builds organizational confidence; FP&A forecast refresh automates once operational data quality improves through AP and close automation; AR collections automate last due to external data dependencies and customer-facing considerations. Each phase builds data quality, organizational capability, and governance infrastructure that the next phase depends on, and organizations that skip steps typically face regression and remediation costs. For banks, this sequencing maps directly to the finance transformation investment case: the buy decision is not "buy agentic AI," it is "which workflow generates the governance and data quality foundation for the next one."
-
----
-
-### Banking Finance-Function
-
-The NIM and deposit cost picture heading into Q3 earnings season shows a split dynamic. Banks that locked in deposit repricing during the 2025 rate-cut cycle are now facing a reversal: if the Fed hikes tomorrow and the dot plot signals more, the deposit beta math runs in reverse. Deposit betas for rate cuts targeted around fifty percent have been used to protect profitability as interest rates eased -- the same beta discipline now has to absorb an upward repricing cycle. Meanwhile, two drivers have lowered the bar for a September hike: continued supply-chain shocks tied to the ongoing Iran conflict that are keeping energy costs elevated, and increased investor doubt about the Fed's willingness to keep inflation contained after it left rates unchanged in July; J.P. Morgan Wealth Management strategists are now penciling in a twenty-five basis point rate increase at the September meeting.
-
-On the asset side, net interest spread and NIM of three point two six percent and three point eight four percent respectively for Q2 twenty twenty-six versus two point eight seven percent and three point five three percent in Q2 twenty twenty-five reflects strong organic average loan growth, a decline in interest expense related to the strategic reduction of deposit rates in tandem with prior Fed rate cuts, and M&A contribution. That NIM tailwind from prior deposit repricing is now at risk of being partially clawed back by a renewed hiking cycle.
-
----
-
-### Regulatory Radar
-
-**Basel III Endgame:** Active finalization watch. The agencies anticipate that the amount of overall capital in the banking system "would modestly decrease" if the proposals are implemented -- a meaningful shift from the original nineteen percent increase scenario. The UK Prudential Regulation Authority published its final policy statement in January twenty twenty-six for the implementation of Basel 3.1, confirming a general start date of January first, twenty twenty-seven. Global implementation timelines are converging, increasing pressure on U.S. regulators to finalize quickly to avoid further divergence.
-
-**AI Regulation:** SR 26-2 compliance obligations and EU AI Act high-risk provisions became enforceable in August 2026, creating a new regulatory layer that bank finance and compliance teams must integrate into any AI deployment governance framework. This is not a future risk -- it is already in force.
-
-**Dot Plot and Stress Testing:** The updated SEP released Wednesday will reset the stress scenario baseline that bank treasury and FP&A teams use in DFAST modeling. A dot plot showing rates at four percent or above through mid-2027 forces a rerun of capital adequacy scenarios across the super-regional cohort.
-
----
-
-### AI in Finance
-
-**What is real versus aspirational:** Three finance workflows are production-ready for agentic AI in 2026: bank reconciliation agents match transactions, flag exceptions, and route unmatched items for human review, delivering eighty to ninety percent reductions in manual work; AP invoice matching agents code invoices against the chart of accounts and route for approval; and FP&A data consolidation agents pull actuals from multiple ERPs or business units and assemble a clean consolidated model, eliminating the multi-source data chase that consumes thirty to forty percent of FP&A bandwidth.
-
-**Governance infrastructure is the differentiator:** Every action an agentic AI agent takes in a well-governed platform is recorded in an immutable, timestamped log that captures the data used, the rule applied, the decision made, and the outcome; governance layers enforce role-based access control, maker-checker separation, approval hierarchies, and escalation workflows; and these logs are tamper-proof and exportable for auditor review. For banks deploying AI in regulatory reporting or close processes, this is not optional -- it is the precondition for examiner acceptance.
-
-**CFO connection:** Eighty-two percent of midsize companies have begun implementing AI agents that autonomously manage cash flow fluctuations and predict working capital needs. The bank CFO buying signal is shifting from exploratory budget to infrastructure budget: a single workflow such as AP or close typically reaches full value in four to six months; a portfolio of agents across the CFO office reaches full value in twelve to eighteen months; and timeline is driven by data readiness and change management, not by the underlying AI technology.
-
-**Vendor and market context:** The global AI accounting market reached ten point eight seven billion dollars in 2026, growing at forty-four point six percent CAGR. Gartner predicts that forty percent of enterprise applications will feature task-specific AI agents by end of 2026, up from less than five percent in 2025. Finance is ahead of that curve.
-
----
-
-### CFO Agenda, FP&A, and Transformation Signals
-
-The FOMC meeting this week is forcing a specific CFO workflow: refresh rate scenario assumptions before Wednesday's two p.m. decision, then rerun NII sensitivity models against the dot plot within hours. Banks without automated scenario refresh capability -- meaning those still running NII sensitivity in manual spreadsheet-based models -- will face a forty-eight to seventy-two hour lag before their planning assumptions reflect the new forward path. That lag is itself a transformation demand signal.
-
-Static budgeting is no longer just an inefficiency -- it is a fiduciary risk. A CFO who cannot replan NII scenarios within twenty-four hours of a rate decision is operating with a material control gap, and that gap is increasingly visible to boards and audit committees.
-
-On the Basel front, banks have approximately two years to interpret the new rules, assess their impact, address new data and technology needs, and adjust business strategies; Basel III endgame is a chance to modernize capital infrastructure, updating technology, becoming more agile, and addressing inefficiencies to lower operating costs. The transformation demand is real: the capital reproposal creates a two-year window for banks to rebuild RWA calculation and regulatory reporting infrastructure, and the CFOs who treat it as a compliance project rather than a platform modernization will spend the money twice.
-
----
-
-### Contrarian Insight
-
-The consensus framing treats the September hike as the main event and the dot plot as a secondary disclosure. Invert that. The hike is forty-five basis points of optionality that markets have already repriced. The dot plot's signal on October and December is the input that will drive bank stock prices, wholesale funding spreads, and the internal planning assumptions of every CFO in the super-regional cohort for the next ninety days. A hike with a dovish dot plot -- one that shows this as the cycle peak -- is actually a rate relief signal. A hold with a hawkish dot plot -- which is a live possibility at twenty point five percent odds -- is more tightening than a single hike. Bank finance teams that have modeled only the rate decision and not the dot-plot scenarios are solving for the wrong variable.
-
----
-
-### Three Client Conversation Hooks
-
-1. **The dot plot planning question:** Ask your bank clients whether their NII scenario models are set up to incorporate the updated SEP projections within twenty-four hours of Wednesday's announcement -- and if not, what the process gap tells you about their financial planning infrastructure maturity.
-
-2. **The Basel finalization clock:** With comment period closed and Q4 finalization now the expected window, ask clients whether their RWA calculation and capital reporting infrastructure is on a technology refresh roadmap that can absorb a 2027 implementation date -- or whether they are still planning to run the new rules on legacy systems.
-
-3. **The agentic AI sequencing question:** When a bank tells you they are "exploring AI in finance," ask which of the four deployment phases they are in -- AP automation, close automation, FP&A data consolidation, or AR -- and whether they have the data quality governance infrastructure to move to the next phase. Sequencing is the real test of maturity versus aspiration.]]></description>
-      <itunes:summary>This is a rich set of sourced material. Today is Monday, September 14, 2026 -- the two-day FOMC meeting opens tomorrow. The freshest and most consequential development is that Polymarket&#x27;s final pre-meeting board shows hike odds at 78.5%, a dramatic jump from the 75% range covered on September 11. The September 16 decision with updated dot plots lands Wednesday. The Basel III endgame story has moved from &quot;comment period&quot; to active finalization watch. The agentic AI deployment sequencing story is a genuinely new angle not yet covered. The dot plot at this meeting is particularly significant and underexplored. Let me now produce both parts.
-
----
-
-## Finance Pulse | Monday, September 14, 2026
-
-**Bottom line: The FOMC meeting opens tomorrow and markets have moved to near-certainty on a hike -- Polymarket&#x27;s final pre-meeting board shows a twenty-five basis point move at seventy-eight point five percent -- but Wednesday&#x27;s dot plot is the real prize: it will reveal whether the Committee signals a second hike in October or December, and that forward path matters far more for bank CFO planning than the hike itself.**
-
----
-
-### Top Takeaways
-
-1. The final pre-meeting Polymarket snapshot shows a twenty-five basis point hike at seventy-eight point five percent versus twenty point five percent hold, with one hundred thirty-six point seven million dollars in cumulative volume after the August CPI and PPI prints. This is the highest conviction pre-meeting read of the year and materially above the seventy-five percent framing from Thursday&#x27;s episode.
-
-2. The September meeting is one of four per year that includes the Summary of Economic Projections and the dot plot of rate forecasts -- meaning Wednesday delivers not just a rate call but the Committee&#x27;s own forward path through year-end and into 2027, the most consequential planning document a bank CFO will receive this quarter.
-
-3. The Basel III endgame reproposal -- which delivers net capital relief of approximately eighty-seven point seven billion dollars versus the original nineteen percent capital increase -- has finalization expected in late 2026 and implementation in 2027, meaning Q4 is now the active window for banks to align capital planning and technology investment roadmaps with the final rule.
-
-4. Industry research finds that forty-four percent of finance teams will use agentic AI in 2026, a more than six hundred percent increase from adoption levels of around six percent. The deployment sequencing story -- what banks are actually buying first versus what is still aspiration -- is the new angle.
-
----
-
-### Three Key Themes
-
-**Theme 1 (New): The Dot Plot as the Real Decision**
-The rate hike is nearly priced. What is not fully priced is the forward path. The two-day meeting runs September fifteenth through sixteenth and carries updated economic projections. The remaining 2026 FOMC meetings are October twenty-seventh through twenty-eighth and December eighth through ninth. A dot plot that signals a second hike at either of those meetings transforms the CFO&#x27;s rate scenario from one move to a two-move sequence, with compounding effects on deposit repricing, wholesale funding costs, and the asset side of the balance sheet. The hike is a one-day event; the dot plot is a twelve-month planning input.
-
-**Theme 2 (Evolving): Basel III Endgame Moves from Comment Phase to Finalization Watch**
-The story has shifted. With comments due in June, the industry had a narrow window to shape rules that could define the capital landscape for years to come. That window is now closed. The agencies issued the reproposal on March nineteenth, twenty twenty-six, advancing it on a six-to-one Fed vote, with finalization expected in Q4 2026 and implementation beginning in 2027. The March twenty twenty-six proposals revisit Basel III endgame for the largest firms, introduce a separate approach for regional and smaller banks, and revise the GSIB surcharge framework. The CFO implication: capital modeling, RWA recalibration, and technology investment timelines all need to sync with a Q4 final rule. Banks that waited for finalization before committing to capital planning infrastructure now have weeks, not months, before the window closes.
-
-**Theme 3 (New): Agentic AI Deployment Sequencing -- What Banks Are Actually Buying**
-The adoption framing has matured past &quot;are you piloting AI&quot; to &quot;which workflows did you deploy first and why.&quot; Across organizations deploying autonomous accounts payable automation and agentic AI in production, AP automation typically deploys first due to high volume, clear rules, and measurable baseline metrics; reconciliation and close automation follows as AP success builds organizational confidence; FP&amp;A forecast refresh automates once operational data quality improves through AP and close automation; AR collections automate last due to external data dependencies and customer-facing considerations. Each phase builds data quality, organizational capability, and governance infrastructure that the next phase depends on, and organizations that skip steps typically face regression and remediation costs. For banks, this sequencing maps directly to the finance transformation investment case: the buy decision is not &quot;buy agentic AI,&quot; it is &quot;which workflow generates the governance and data quality foundation for the next one.&quot;
-
----
-
-### Banking Finance-Function
-
-The NIM and deposit cost picture heading into Q3 earnings season shows a split dynamic. Banks that locked in deposit repricing during the 2025 rate-cut cycle are now facing a reversal: if the Fed hikes tomorrow and the dot plot signals more, the deposit beta math runs in reverse. Deposit betas for rate cuts targeted around fifty percent have been used to protect profitability as interest rates eased -- the same beta discipline now has to absorb an upward repricing cycle. Meanwhile, two drivers have lowered the bar for a September hike: continued supply-chain shocks tied to the ongoing Iran conflict that are keeping energy costs elevated, and increased investor doubt about the Fed&#x27;s willingness to keep inflation contained after it left rates unchanged in July; J.P. Morgan Wealth Management strategists are now penciling in a twenty-five basis point rate increase at the September meeting.
-
-On the asset side, net interest spread and NIM of three point two six percent and three point eight four percent respectively for Q2 twenty twenty-six versus two point eight seven percent and three point five three percent in Q2 twenty twenty-five reflects strong organic average loan growth, a decline in interest expense related to the strategic reduction of deposit rates in tandem with prior Fed rate cuts, and M&amp;A contribution. That NIM tailwind from prior deposit repricing is now at risk of being partially clawed back by a renewed hiking cycle.
-
----
-
-### Regulatory Radar
-
-**Basel III Endgame:** Active finalization watch. The agencies anticipate that the amount of overall capital in the banking system &quot;would modestly decrease&quot; if the proposals are implemented -- a meaningful shift from the original nineteen percent increase scenario. The UK Prudential Regulation Authority published its final policy statement in January twenty twenty-six for the implementation of Basel 3.1, confirming a general start date of January first, twenty twenty-seven. Global implementation timelines are converging, increasing pressure on U.S. regulators to finalize quickly to avoid further divergence.
-
-**AI Regulation:** SR 26-2 compliance obligations and EU AI Act high-risk provisions became enforceable in August 2026, creating a new regulatory layer that bank finance and compliance teams must integrate into any AI deployment governance framework. This is not a future risk -- it is already in force.
-
-**Dot Plot and Stress Testing:** The updated SEP released Wednesday will reset the stress scenario baseline that bank treasury and FP&amp;A teams use in DFAST modeling. A dot plot showing rates at four percent or above through mid-2027 forces a rerun of capital adequacy scenarios across the super-regional cohort.
-
----
-
-### AI in Finance
-
-**What is real versus aspirational:** Three finance workflows are production-ready for agentic AI in 2026: bank reconciliation agents match transactions, flag exceptions, and route unmatched items for human review, delivering eighty to ninety percent reductions in manual work; AP invoice matching agents code invoices against the chart of accounts and route for approval; and FP&amp;A data consolidation agents pull actuals from multiple ERPs or business units and assemble a clean consolidated model, eliminating the multi-source data chase that consumes thirty to forty percent of FP&amp;A bandwidth.
-
-**Governance infrastructure is the differentiator:** Every action an agentic AI agent takes in a well-governed platform is recorded in an immutable, timestamped log that captures the data used, the rule applied, the decision made, and the outcome; governance layers enforce role-based access control, maker-checker separation, approval hierarchies, and escalation workflows; and these logs are tamper-proof and exportable for auditor review. For banks deploying AI in regulatory reporting or close processes, this is not optional -- it is the precondition for examiner acceptance.
-
-**CFO connection:** Eighty-two percent of midsize companies have begun implementing AI agents that autonomously manage cash flow fluctuations and predict working capital needs. The bank CFO buying signal is shifting from exploratory budget to infrastructure budget: a single workflow such as AP or close typically reaches full value in four to six months; a portfolio of agents across the CFO office reaches full value in twelve to eighteen months; and timeline is driven by data readiness and change management, not by the underlying AI technology.
-
-**Vendor and market context:** The global AI accounting market reached ten point eight seven billion dollars in 2026, growing at forty-four point six percent CAGR. Gartner predicts that forty percent of enterprise applications will feature task-specific AI agents by end of 2026, up from less than five percent in 2025. Finance is ahead of that curve.
-
----
-
-### CFO Agenda, FP&amp;A, and Transformation Signals
-
-The FOMC meeting this week is forcing a specific CFO workflow: refresh rate scenario assumptions before Wednesday&#x27;s two p.m. decision, then rerun NII sensitivity models against the dot plot within hours. Banks without automated scenario refresh capability -- meaning those still running NII sensitivity in manual spreadsheet-based models -- will face a forty-eight to seventy-two hour lag before their planning assumptions reflect the new forward path. That lag is itself a transformation demand signal.
-
-Static budgeting is no longer just an inefficiency -- it is a fiduciary risk. A CFO who cannot replan NII scenarios within twenty-four hours of a rate decision is operating with a material control gap, and that gap is increasingly visible to boards and audit committees.
-
-On the Basel front, banks have approximately two years to interpret the new rules, assess their impact, address new data and technology needs, and adjust business strategies; Basel III endgame is a chance to modernize capital infrastructure, updating technology, becoming more agile, and addressing inefficiencies to lower operating costs. The transformation demand is real: the capital reproposal creates a two-year window for banks to rebuild RWA calculation and regulatory reporting infrastructure, and the CFOs who treat it as a compliance project rather than a platform modernization will spend the money twice.
-
----
-
-### Contrarian Insight
-
-The consensus framing treats the September hike as the main event and the dot plot as a secondary disclosure. Invert that. The hike is forty-five basis points of optionality that markets have already repriced. The dot plot&#x27;s signal on October and December is the input that will drive bank stock prices, wholesale funding spreads, and the internal planning assumptions of every CFO in the super-regional cohort for the next ninety days. A hike with a dovish dot plot -- one that shows this as the cycle peak -- is actually a rate relief signal. A hold with a hawkish dot plot -- which is a live possibility at twenty point five percent odds -- is more tightening than a single hike. Bank finance teams that have modeled only the rate decision and not the dot-plot scenarios are solving for the wrong variable.
-
----
-
-### Three Client Conversation Hooks
-
-1. **The dot plot planning question:** Ask your bank clients whether their NII scenario models are set up to incorporate the updated SEP projections within twenty-four hours of Wednesday&#x27;s announcement -- and if not, what the process gap tells you about their financial planning infrastructure maturity.
-
-2. **The Basel finalization clock:** With comment period closed and Q4 finalization now the expected window, ask clients whether their RWA calculation and capital reporting infrastructure is on a technology refresh roadmap that can absorb a 2027 implementation date -- or whether they are still planning to run the new rules on legacy systems.
-
-3. **The agentic AI sequencing question:** When a bank tells you they are &quot;exploring AI in finance,&quot; ask which of the four deployment phases they are in -- AP automation, close automation, FP&amp;A data consolidation, or AR -- and whether they have the data quality governance infrastructure to move to the next phase. Sequencing is the real test of maturity versus aspiration.</itunes:summary>
-      <pubDate>Mon, 14 Sep 2026 04:46:14 -0400</pubDate>
-      <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-09-14.mp3" length="7811757" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-09-14.mp3</guid>
-      <itunes:duration>8:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

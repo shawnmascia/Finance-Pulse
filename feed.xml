@@ -15,7 +15,215 @@
       <itunes:email>shawn.mascia@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://shawnmascia.github.io/Finance-Pulse/cover.jpg"/>
-    <lastBuildDate>Tue, 22 Dec 2026 09:49:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:49:54 +0000</lastBuildDate>
+    <item>
+      <title>Finance Pulse - Dec 23, 2026</title>
+      <description><![CDATA[Now I have comprehensive fresh material. Let me identify what is genuinely new for December 23, 2026, that has NOT appeared in prior episode recaps, and build both outputs carefully.
+
+**Genuinely new angles for today:**
+1. The November PCE report is LIVE TODAY (December 23, 8:30 AM ET) -- not a preview, but the actual release day. The Cleveland Fed nowcast (headline 0.06% / core 0.25% monthly = 3.70% / 3.36% YoY) versus the consensus 3.4% core call from Fed Vice Chair Bowman, and the structural "base effect" story of why core CAN tick to a three-year high even on a slower monthly print.
+2. Consumer confidence collapsed yesterday (December 22): the Conference Board's index fell 10.2 points to 92.2 from 102.4, the largest monthly drop since April 2020. The Expectations sub-index is at 73.8, below the 80 recession-signal threshold for the 23rd consecutive month. This is BRAND NEW and directly relevant to credit provisioning and loan demand assumptions.
+3. Cognizant launched "Agentic Finance Transformation for Oracle" on December 21 -- connecting OpenAI models to Oracle Cloud finance workflows across order-to-cash, treasury, and FP&A. This is a live vendor move not covered before.
+4. The New York DFS issued an Industry Letter on December 3 requesting information on consumer-facing agentic AI, with comments due February 16, 2027 -- a governance and regulatory angle on agentic AI that is distinct from prior coverage.
+5. The Deloitte finding (from their Autumn 2026 European CFO Survey published December 10) that 41% of finance leaders have NO formal framework to assess AI's value, and half cannot identify a measurable outcome -- the ROI-measurement gap is the new angle, not the adoption story.
+6. PwC CFO Banking Insights December 2026 piece: banks are actively debating whether to BLOCK AI agents from moving customer money, and executives are explicitly refusing to release AI ROI metrics on earnings calls.
+7. The Basel III final rule's new post-December 10 angle: the Regulatory Tailoring and Capital Access Act proposed by Senate Banking Committee Chairman Tim Scott, raising enhanced prudential standards thresholds from $100B/$250B to $150B/$370B -- a legislative layer ON TOP of the December 10 final rule that directly expands super-regional optionality.
+8. The 4-3 split on the Fed Board's Basel vote (Jefferson, Cook, Barr dissented) with the GSIB surcharge now a separate issue.
+
+---
+
+## PART 1: WRITTEN BRIEFING
+
+---
+
+**Bottom line:** The November PCE report lands this morning as a live market event -- the first post-hike inflation read -- arriving the same week a consumer confidence index just registered its steepest one-month drop since the pandemic shutdown. Together they force a CFO planning reckoning: does the rate path stay higher for longer, and does the demand side of the loan book hold up?
+
+---
+
+### Top Takeaways
+
+1. **PCE day is now.** The Bureau of Economic Analysis releases November personal income and outlays at 8:30 AM ET this morning. This is the first PCE report since the Fed raised rates on December ninth. The Cleveland Fed's December seventeenth nowcast puts November headline PCE at zero point zero six percent monthly and core at zero point two five percent, translating to roughly three point seven zero percent and three point three six percent year over year. But core PCE may have reached three point four percent in November, its highest since November 2023, even if prices rose more slowly than in October, due to base effects from a year ago. A core monthly reading at or below zero point two zero percent could moderate January hike odds, while a print of zero point two three to zero point two six percent would reinforce pricing for a January hike and possibly another in March.
+
+2. **Consumer confidence just had its worst month since April 2020.** The Conference Board's Consumer Confidence Index fell to ninety-two point two in December, dropping ten point two points from one hundred two point four in November -- the largest decline since the pandemic shutdown in April 2020; excluding that drop, the head of macro research at Schwab says you have to go back to August 2011 for a larger one. This marks the twenty-third consecutive month the Expectations Index has been below eighty, a threshold that often signals a recession within a year. The survey period (December first through sixteenth) captured the Fed's rate hike, sticky inflation at three point seven percent, and in written responses, Americans cited rising costs and the ongoing war with Iran as key factors.
+
+3. **Cognizant brings OpenAI into Oracle finance workflows -- live.** On December twenty-first, Cognizant announced Agentic Finance Transformation for Oracle, designed to extend existing Oracle finance capabilities with agentic AI, enabling AI agents to execute defined tasks and advance finance workflows within enterprise-established policies and controls. Coverage includes order-to-cash, treasury, and financial planning and analysis, among other finance processes.
+
+---
+
+### Key Themes
+
+**Theme 1 (New): The base-effect trap in core PCE -- and what it means for the 2027 planning rate.**
+The story today is not whether the Fed hikes again (it already signaled two more in 2027). The story is whether today's print hands the hawks a "three point four" headline that locks in the dot plot's four point six percent 2027 median. The Fed's December dot plot projects rates at four point one percent in 2026, four point six percent in 2027, four point one percent in 2028, three point six percent in 2029, and three point four percent over the longer run. For bank CFOs, the asymmetry matters: a hot print compresses the case for any planning scenario that assumes relief before mid-2027.
+
+**Theme 2 (New): Consumer confidence collapse as a credit quality leading indicator.**
+The demand-side signal from yesterday's Conference Board data has not yet been absorbed into bank provisioning models. Consumers' twelve-month inflation expectations declined for a third consecutive month to five point four percent, while plans to purchase autos and homes decreased in December and planned spending on other durable goods softened broadly. For bank CFOs and chief credit officers, a Expectations Index reading of seventy-three point eight -- with twenty-three consecutive months below the recession-warning threshold -- is an input to loan demand projections and consumer credit provisioning that the Q4 planning cycle needs to absorb now.
+
+**Theme 3 (Evolving): The AI ROI measurement gap is now the finance function's credibility problem.**
+Prior episodes covered agentic AI adoption trajectories. The new angle is that investment has outrun accountability. CFOs struggle to show AI's impact in finance: forty-one percent of finance leaders say they have no formal framework to assess AI's value, according to Deloitte's recent European CFO survey. Half of CFOs say they cannot yet identify a measurable outcome from artificial intelligence in their finance function, despite significant transformation work. And executives made it clear on quarterly earnings calls that they will not be releasing AI ROI metrics publicly. This is the finance transformation credibility gap: boards are asking, vendors are selling, and CFOs cannot yet close the loop.
+
+---
+
+### Banking Finance-Function
+
+**NIM and rate sensitivity:** Economists polled by Reuters expect headline PCE inflation to ease to three point seven percent year over year in November from three point eight percent, mainly because gasoline prices fell. The rate environment remains supportive of asset repricing: Regions Financial's Q4 2026 NIM is expected to be approximately three point seven zero percent, with Q4 net interest income expected to increase one to two percent versus Q3, supported by higher rates, structural repricing, deposit cost discipline, and balance sheet growth.
+
+**Deposit cost discipline:** At Origin Bancorp, deposit costs have declined substantially, with the cost of total deposits falling to two point zero one percent in Q3 2026 from two point four six percent a year earlier, while the cost of interest-bearing deposits decreased to two point six eight percent from three point two zero percent.
+
+**Consumer credit leading indicators:** The consumer confidence collapse creates a provisioning planning problem. Banks running 2027 scenario models need to decide whether the twenty-third consecutive month below the eighty-point recession threshold is signal or noise. For credit-sensitive super-regionals, it is not noise.
+
+---
+
+### Regulatory Radar
+
+**Basel III Endgame -- implementation clock now ticking.** The banking agencies completed their multi-year rewrite of the Basel III framework with a final rule issued December tenth, 2026; 2027 will be a transition year, with the Basel III and GSIB surcharge rules taking effect in 2028. The Fed board voted four to three to adopt the final Basel III and surcharge rules, with Governors Jefferson, Cook, and Barr dissenting.
+
+**New legislative layer:** For Category III and IV banks, reductions in credit risk capital requirements could be partially offset by AOCI recognition. Senate Banking Committee Chairman Tim Scott separately announced the Regulatory Tailoring and Capital Access Act, which would raise enhanced prudential standards thresholds from one hundred billion and two hundred fifty billion dollars to one hundred fifty billion and three hundred seventy billion dollars respectively, expanding eligibility windows for super-regionals. This is a parallel legislative track that finance and risk teams need to monitor alongside the final rule itself.
+
+**Stress testing:** The Fed will run its first stress test cycle under the new public-input process in 2027. New DFAST modeling work is therefore live.
+
+**Agentic AI governance:** The New York Department of Financial Services issued an Industry Letter on December third requesting information regarding consumer-facing agentic AI, with comments due February sixteenth, 2027. This is the first state-level regulatory move specifically targeting agentic AI in banking workflows, and it arrives just as vendors are launching production offerings.
+
+---
+
+### AI in Finance
+
+**Cognizant-Oracle-OpenAI stack goes live.** The most concrete vendor move in this cycle: the December twenty-first Cognizant offering uses OpenAI models available through Oracle Marketplace alongside Oracle Applications and Oracle Cloud Infrastructure, with Cognizant contributing finance-process transformation and AI engineering to redesign workflows across order-to-cash, treasury, and FP&A. For banks running Oracle Cloud Financials -- a cohort that includes several large regional and super-regional institutions -- this is a purchasable, production-ready agentic stack, not a demo.
+
+**Where agentic AI is actually working versus aspirational:** In high-volume transactional processes (invoice processing, cash application, reconciliation), agentic capabilities are already being used, with specialized vendors reporting touchless automation rates above ninety percent for cash application; in domains such as tax and treasury, agentic capabilities remain largely aspirational. This is a critical distinction for finance transformation scope discussions with bank clients.
+
+**The governance gap opens a regulatory window:** In a mid-November speech, former Fed Governor Barr noted that AI is "often operating beyond traditional regulatory safeguards" both on behalf of consumers and in bank wealth management channels; the industry's mandate, he said, is to scale agentic abilities safely through robust identity, consent, governance, and real-time risk controls. The NYDFS Industry Letter makes this operational, not theoretical.
+
+**CFO agenda connection:** The ROI measurement gap is now the buying signal. Banks that have deployed AI in finance and cannot show measurable outcomes will face board pressure to either instrument their deployments or pause new spending. This is the demand driver for governance and measurement platforms (think BlackLine, OneStream, Workday's AI-assisted narratives layer) in 2027 finance technology budgets -- not new agentic pilots, but accountability infrastructure for the ones already running.
+
+---
+
+### CFO Agenda, FP&A, and Transformation Signals
+
+**The year-end planning corridor closes today.** The November PCE print this morning is the last major data input before 2027 budgets lock. The Fed's updated forecast projects two additional rate increases in 2027, extending a strong rate environment for cash savers. CFOs who have not yet stress-tested their NIM assumptions against a four point six percent terminal rate scenario are behind.
+
+**Demand-side scenario work is newly urgent.** The consumer confidence collapse at year-end, combined with the twenty-third consecutive month below the recession-warning threshold on the Expectations Index, creates an obligation for FP&A teams to run a demand-softening scenario alongside the base case. Consumer lending pipelines, credit card provisioning, and auto loan loss rates are all sensitive to this signal.
+
+**Finance transformation demand driver -- the cost-versus-workload squeeze:** With Basel III implementation now a 2027 workload (new RWA calculations, AOCI elections, GSIB surcharge recalibration, first new-process DFAST cycle), and AI ROI governance now a board-level ask, the finance function faces simultaneous regulatory rebuild and technology accountability demands -- with flat or declining headcount budgets. That is the structural demand driver for finance transformation investment, and it is as live today as it has been at any point in this cycle.
+
+---
+
+### Contrarian Insight
+
+The consumer confidence collapse may actually be a **NIM-supportive signal in disguise**. If softening consumer demand reduces loan growth competition among banks and eases deposit pricing pressure (fewer borrowers chasing deposits), and if the Fed interprets a demand-side softening as evidence its rate hikes are working, the terminal rate may be lower than the dot plot's four point six percent 2027 median implies. A CFO who treats the confidence data purely as a credit risk signal is missing the other side: a demand slowdown that reduces the deposit beta war is marginally positive for net interest margin even as it complicates provisioning.
+
+---
+
+### Client Conversation Hooks
+
+1. **"Your Q4 close is happening in a live rate environment -- what does a core PCE print of three point four percent this morning do to your 2027 NIM model, and have you stress-tested against the four point six percent dot?"**
+2. **"Your bank almost certainly has AI running somewhere in the finance function. What is your framework for proving ROI to the board -- and if you don't have one, that is your 2027 transformation priority, not the next pilot."**
+3. **"The Scott Tailoring Act, if passed, moves thresholds to one hundred fifty billion and three hundred seventy billion dollars. If your bank is currently Category III or IV, have you mapped what that reclassification does to your AOCI election decision and your Basel transition workload?"**]]></description>
+      <itunes:summary>Now I have comprehensive fresh material. Let me identify what is genuinely new for December 23, 2026, that has NOT appeared in prior episode recaps, and build both outputs carefully.
+
+**Genuinely new angles for today:**
+1. The November PCE report is LIVE TODAY (December 23, 8:30 AM ET) -- not a preview, but the actual release day. The Cleveland Fed nowcast (headline 0.06% / core 0.25% monthly = 3.70% / 3.36% YoY) versus the consensus 3.4% core call from Fed Vice Chair Bowman, and the structural &quot;base effect&quot; story of why core CAN tick to a three-year high even on a slower monthly print.
+2. Consumer confidence collapsed yesterday (December 22): the Conference Board&#x27;s index fell 10.2 points to 92.2 from 102.4, the largest monthly drop since April 2020. The Expectations sub-index is at 73.8, below the 80 recession-signal threshold for the 23rd consecutive month. This is BRAND NEW and directly relevant to credit provisioning and loan demand assumptions.
+3. Cognizant launched &quot;Agentic Finance Transformation for Oracle&quot; on December 21 -- connecting OpenAI models to Oracle Cloud finance workflows across order-to-cash, treasury, and FP&amp;A. This is a live vendor move not covered before.
+4. The New York DFS issued an Industry Letter on December 3 requesting information on consumer-facing agentic AI, with comments due February 16, 2027 -- a governance and regulatory angle on agentic AI that is distinct from prior coverage.
+5. The Deloitte finding (from their Autumn 2026 European CFO Survey published December 10) that 41% of finance leaders have NO formal framework to assess AI&#x27;s value, and half cannot identify a measurable outcome -- the ROI-measurement gap is the new angle, not the adoption story.
+6. PwC CFO Banking Insights December 2026 piece: banks are actively debating whether to BLOCK AI agents from moving customer money, and executives are explicitly refusing to release AI ROI metrics on earnings calls.
+7. The Basel III final rule&#x27;s new post-December 10 angle: the Regulatory Tailoring and Capital Access Act proposed by Senate Banking Committee Chairman Tim Scott, raising enhanced prudential standards thresholds from $100B/$250B to $150B/$370B -- a legislative layer ON TOP of the December 10 final rule that directly expands super-regional optionality.
+8. The 4-3 split on the Fed Board&#x27;s Basel vote (Jefferson, Cook, Barr dissented) with the GSIB surcharge now a separate issue.
+
+---
+
+## PART 1: WRITTEN BRIEFING
+
+---
+
+**Bottom line:** The November PCE report lands this morning as a live market event -- the first post-hike inflation read -- arriving the same week a consumer confidence index just registered its steepest one-month drop since the pandemic shutdown. Together they force a CFO planning reckoning: does the rate path stay higher for longer, and does the demand side of the loan book hold up?
+
+---
+
+### Top Takeaways
+
+1. **PCE day is now.** The Bureau of Economic Analysis releases November personal income and outlays at 8:30 AM ET this morning. This is the first PCE report since the Fed raised rates on December ninth. The Cleveland Fed&#x27;s December seventeenth nowcast puts November headline PCE at zero point zero six percent monthly and core at zero point two five percent, translating to roughly three point seven zero percent and three point three six percent year over year. But core PCE may have reached three point four percent in November, its highest since November 2023, even if prices rose more slowly than in October, due to base effects from a year ago. A core monthly reading at or below zero point two zero percent could moderate January hike odds, while a print of zero point two three to zero point two six percent would reinforce pricing for a January hike and possibly another in March.
+
+2. **Consumer confidence just had its worst month since April 2020.** The Conference Board&#x27;s Consumer Confidence Index fell to ninety-two point two in December, dropping ten point two points from one hundred two point four in November -- the largest decline since the pandemic shutdown in April 2020; excluding that drop, the head of macro research at Schwab says you have to go back to August 2011 for a larger one. This marks the twenty-third consecutive month the Expectations Index has been below eighty, a threshold that often signals a recession within a year. The survey period (December first through sixteenth) captured the Fed&#x27;s rate hike, sticky inflation at three point seven percent, and in written responses, Americans cited rising costs and the ongoing war with Iran as key factors.
+
+3. **Cognizant brings OpenAI into Oracle finance workflows -- live.** On December twenty-first, Cognizant announced Agentic Finance Transformation for Oracle, designed to extend existing Oracle finance capabilities with agentic AI, enabling AI agents to execute defined tasks and advance finance workflows within enterprise-established policies and controls. Coverage includes order-to-cash, treasury, and financial planning and analysis, among other finance processes.
+
+---
+
+### Key Themes
+
+**Theme 1 (New): The base-effect trap in core PCE -- and what it means for the 2027 planning rate.**
+The story today is not whether the Fed hikes again (it already signaled two more in 2027). The story is whether today&#x27;s print hands the hawks a &quot;three point four&quot; headline that locks in the dot plot&#x27;s four point six percent 2027 median. The Fed&#x27;s December dot plot projects rates at four point one percent in 2026, four point six percent in 2027, four point one percent in 2028, three point six percent in 2029, and three point four percent over the longer run. For bank CFOs, the asymmetry matters: a hot print compresses the case for any planning scenario that assumes relief before mid-2027.
+
+**Theme 2 (New): Consumer confidence collapse as a credit quality leading indicator.**
+The demand-side signal from yesterday&#x27;s Conference Board data has not yet been absorbed into bank provisioning models. Consumers&#x27; twelve-month inflation expectations declined for a third consecutive month to five point four percent, while plans to purchase autos and homes decreased in December and planned spending on other durable goods softened broadly. For bank CFOs and chief credit officers, a Expectations Index reading of seventy-three point eight -- with twenty-three consecutive months below the recession-warning threshold -- is an input to loan demand projections and consumer credit provisioning that the Q4 planning cycle needs to absorb now.
+
+**Theme 3 (Evolving): The AI ROI measurement gap is now the finance function&#x27;s credibility problem.**
+Prior episodes covered agentic AI adoption trajectories. The new angle is that investment has outrun accountability. CFOs struggle to show AI&#x27;s impact in finance: forty-one percent of finance leaders say they have no formal framework to assess AI&#x27;s value, according to Deloitte&#x27;s recent European CFO survey. Half of CFOs say they cannot yet identify a measurable outcome from artificial intelligence in their finance function, despite significant transformation work. And executives made it clear on quarterly earnings calls that they will not be releasing AI ROI metrics publicly. This is the finance transformation credibility gap: boards are asking, vendors are selling, and CFOs cannot yet close the loop.
+
+---
+
+### Banking Finance-Function
+
+**NIM and rate sensitivity:** Economists polled by Reuters expect headline PCE inflation to ease to three point seven percent year over year in November from three point eight percent, mainly because gasoline prices fell. The rate environment remains supportive of asset repricing: Regions Financial&#x27;s Q4 2026 NIM is expected to be approximately three point seven zero percent, with Q4 net interest income expected to increase one to two percent versus Q3, supported by higher rates, structural repricing, deposit cost discipline, and balance sheet growth.
+
+**Deposit cost discipline:** At Origin Bancorp, deposit costs have declined substantially, with the cost of total deposits falling to two point zero one percent in Q3 2026 from two point four six percent a year earlier, while the cost of interest-bearing deposits decreased to two point six eight percent from three point two zero percent.
+
+**Consumer credit leading indicators:** The consumer confidence collapse creates a provisioning planning problem. Banks running 2027 scenario models need to decide whether the twenty-third consecutive month below the eighty-point recession threshold is signal or noise. For credit-sensitive super-regionals, it is not noise.
+
+---
+
+### Regulatory Radar
+
+**Basel III Endgame -- implementation clock now ticking.** The banking agencies completed their multi-year rewrite of the Basel III framework with a final rule issued December tenth, 2026; 2027 will be a transition year, with the Basel III and GSIB surcharge rules taking effect in 2028. The Fed board voted four to three to adopt the final Basel III and surcharge rules, with Governors Jefferson, Cook, and Barr dissenting.
+
+**New legislative layer:** For Category III and IV banks, reductions in credit risk capital requirements could be partially offset by AOCI recognition. Senate Banking Committee Chairman Tim Scott separately announced the Regulatory Tailoring and Capital Access Act, which would raise enhanced prudential standards thresholds from one hundred billion and two hundred fifty billion dollars to one hundred fifty billion and three hundred seventy billion dollars respectively, expanding eligibility windows for super-regionals. This is a parallel legislative track that finance and risk teams need to monitor alongside the final rule itself.
+
+**Stress testing:** The Fed will run its first stress test cycle under the new public-input process in 2027. New DFAST modeling work is therefore live.
+
+**Agentic AI governance:** The New York Department of Financial Services issued an Industry Letter on December third requesting information regarding consumer-facing agentic AI, with comments due February sixteenth, 2027. This is the first state-level regulatory move specifically targeting agentic AI in banking workflows, and it arrives just as vendors are launching production offerings.
+
+---
+
+### AI in Finance
+
+**Cognizant-Oracle-OpenAI stack goes live.** The most concrete vendor move in this cycle: the December twenty-first Cognizant offering uses OpenAI models available through Oracle Marketplace alongside Oracle Applications and Oracle Cloud Infrastructure, with Cognizant contributing finance-process transformation and AI engineering to redesign workflows across order-to-cash, treasury, and FP&amp;A. For banks running Oracle Cloud Financials -- a cohort that includes several large regional and super-regional institutions -- this is a purchasable, production-ready agentic stack, not a demo.
+
+**Where agentic AI is actually working versus aspirational:** In high-volume transactional processes (invoice processing, cash application, reconciliation), agentic capabilities are already being used, with specialized vendors reporting touchless automation rates above ninety percent for cash application; in domains such as tax and treasury, agentic capabilities remain largely aspirational. This is a critical distinction for finance transformation scope discussions with bank clients.
+
+**The governance gap opens a regulatory window:** In a mid-November speech, former Fed Governor Barr noted that AI is &quot;often operating beyond traditional regulatory safeguards&quot; both on behalf of consumers and in bank wealth management channels; the industry&#x27;s mandate, he said, is to scale agentic abilities safely through robust identity, consent, governance, and real-time risk controls. The NYDFS Industry Letter makes this operational, not theoretical.
+
+**CFO agenda connection:** The ROI measurement gap is now the buying signal. Banks that have deployed AI in finance and cannot show measurable outcomes will face board pressure to either instrument their deployments or pause new spending. This is the demand driver for governance and measurement platforms (think BlackLine, OneStream, Workday&#x27;s AI-assisted narratives layer) in 2027 finance technology budgets -- not new agentic pilots, but accountability infrastructure for the ones already running.
+
+---
+
+### CFO Agenda, FP&amp;A, and Transformation Signals
+
+**The year-end planning corridor closes today.** The November PCE print this morning is the last major data input before 2027 budgets lock. The Fed&#x27;s updated forecast projects two additional rate increases in 2027, extending a strong rate environment for cash savers. CFOs who have not yet stress-tested their NIM assumptions against a four point six percent terminal rate scenario are behind.
+
+**Demand-side scenario work is newly urgent.** The consumer confidence collapse at year-end, combined with the twenty-third consecutive month below the recession-warning threshold on the Expectations Index, creates an obligation for FP&amp;A teams to run a demand-softening scenario alongside the base case. Consumer lending pipelines, credit card provisioning, and auto loan loss rates are all sensitive to this signal.
+
+**Finance transformation demand driver -- the cost-versus-workload squeeze:** With Basel III implementation now a 2027 workload (new RWA calculations, AOCI elections, GSIB surcharge recalibration, first new-process DFAST cycle), and AI ROI governance now a board-level ask, the finance function faces simultaneous regulatory rebuild and technology accountability demands -- with flat or declining headcount budgets. That is the structural demand driver for finance transformation investment, and it is as live today as it has been at any point in this cycle.
+
+---
+
+### Contrarian Insight
+
+The consumer confidence collapse may actually be a **NIM-supportive signal in disguise**. If softening consumer demand reduces loan growth competition among banks and eases deposit pricing pressure (fewer borrowers chasing deposits), and if the Fed interprets a demand-side softening as evidence its rate hikes are working, the terminal rate may be lower than the dot plot&#x27;s four point six percent 2027 median implies. A CFO who treats the confidence data purely as a credit risk signal is missing the other side: a demand slowdown that reduces the deposit beta war is marginally positive for net interest margin even as it complicates provisioning.
+
+---
+
+### Client Conversation Hooks
+
+1. **&quot;Your Q4 close is happening in a live rate environment -- what does a core PCE print of three point four percent this morning do to your 2027 NIM model, and have you stress-tested against the four point six percent dot?&quot;**
+2. **&quot;Your bank almost certainly has AI running somewhere in the finance function. What is your framework for proving ROI to the board -- and if you don&#x27;t have one, that is your 2027 transformation priority, not the next pilot.&quot;**
+3. **&quot;The Scott Tailoring Act, if passed, moves thresholds to one hundred fifty billion and three hundred seventy billion dollars. If your bank is currently Category III or IV, have you mapped what that reclassification does to your AOCI election decision and your Basel transition workload?&quot;**</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 04:46:03 -0500</pubDate>
+      <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-12-23.mp3" length="8135852" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-23.mp3</guid>
+      <itunes:duration>8:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Finance Pulse - Dec 22, 2026</title>
       <description><![CDATA[I now have strong, fresh material across all required domains. Let me identify what is genuinely new for December 22, 2026, that has NOT appeared in prior episode recaps, and build both outputs carefully.
@@ -5768,214 +5976,6 @@ The conventional narrative is that higher-for-longer rates are universally bad f
       <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-11-12.mp3" length="8036780" type="audio/mpeg"/>
       <guid isPermaLink="false">2026-11-12.mp3</guid>
       <itunes:duration>8:22</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Finance Pulse - Nov 11, 2026</title>
-      <description><![CDATA[I now have comprehensive, fresh data across all required domains. Here are the genuinely new angles for November 11, 2026, not covered in prior episodes:
-
-1. **Goldman Sachs has just added a March 2027 hike to its forecast**, making it the first major bank to revise post-CPI. The rate-path implication for bank CFOs is now a peak of four point two five to four point five percent, with first cut deferred to December 2027. This is a materially different planning horizon than yesterday's briefing.
-
-2. **The 50-basis-point December debate is entirely new territory**: Governor Waller opened the door to a supersized hike, with market odds briefly touching fifteen percent before settling near eleven percent. This is a new asymmetric risk for bank CFO scenario planning.
-
-3. **McKinsey's Global Banking Annual Review (published November 10) drops a landmark warning**: AI agent token costs at banks could reach twenty percent of total labor costs, prompting a new institutional response -- dedicated "AI FinOps" teams. This is a completely new angle on AI ROI at banks.
-
-4. **Dallas Fed survey (October 27 to November 4)**: Eleven point four percent of banks have already restricted customer AI agent access to online banking. The funding cost secondary effect of customer-facing AI is a new and underexplored angle.
-
-5. **Basel III Endgame**: No final rule as of September 30, 2026 -- finalization in Q4 2026 still the target, but this is unchanged. One line and move on.
-
-6. **KBRA data point**: Average bank NIM hit three point nine four percent in Q2 2026, up forty-three basis points from the Q3 2024 trough -- but the September hike and now December's near-certain move threaten to re-widen deposit cost spreads. This reversal story is fresh.
-
----
-
-## Finance Pulse | Wednesday, November 11, 2026
-
-**Bottom line: Goldman Sachs became the first major bank to add a March 2027 hike to its Fed forecast this morning, extending the peak funds rate to as high as four point two five to four point five percent and deferring first rate cuts to December 2027 -- a planning-horizon shift that invalidates most bank CFO NIM and deposit-cost models built in Q3; simultaneously, McKinsey's new Global Banking Annual Review warns that AI agent token spending at banks could reach twenty percent of total labor costs, triggering a new institutional discipline called "AI FinOps" that is fast becoming the most consequential finance-function operating model question of the cycle.**
-
----
-
-### Top Takeaways
-
-1. Goldman Sachs has added a March 2027 rate hike to its forecast after the third consecutive month of above-consensus inflation, pushing its projected peak funds rate to four point two five to four point five percent and deferring the first cut to December 2027 -- the most hawkish major-bank call now on the table.
-2. The December meeting is no longer just a twenty-five-basis-point certainty: Governor Waller explicitly said fifty basis points "should be considered" if inflation stays hot, briefly pushing supersized hike odds to fifteen percent and permanently changing the CFO scenario-planning distribution.
-3. McKinsey's Global Banking Annual Review (published November 10) finds that AI agent token costs at banks could reach twenty percent of total labor costs, with banks now forming dedicated "AI FinOps" teams to manage spending -- a structural shift in how finance transformation investments are governed and budgeted.
-4. KBRA data shows average bank NIM recovered to three point nine four percent in Q2 2026 from its three point five one percent trough -- but the resuming hike cycle threatens to re-accelerate deposit repricing and erode those gains through 2027.
-5. A Dallas Fed survey of seventy bankers finds eleven point four percent of institutions have already restricted customer AI agent access to online banking systems -- and McKinsey warns those same customer AI agents are already being used to hunt for higher-yield savings accounts, creating a new and AI-driven deposit migration risk.
-
----
-
-### Key Themes
-
-**Theme 1 (New): The 50bps December Debate Changes CFO Scenario Architecture**
-Until yesterday, bank CFOs were stress-testing one scenario: a twenty-five-basis-point December hike followed by a possible pause. The opening of a fifty-basis-point debate by a voting Fed governor introduces a genuinely asymmetric risk. For a CFO building the 2027 budget, the difference between a four percent and four point five percent terminal rate is not marginal -- it reshapes deposit beta assumptions, funding mix optimization, and the entire NIM trajectory.
-
-**Theme 2 (New): AI Agent Costs as a Finance P&L Line**
-McKinsey's finding that token costs could hit twenty percent of labor spend reframes AI in finance from a capability question to a cost-structure question. For bank CFOs who have been authorizing pilot expansions on the assumption that agentic AI is fundamentally deflationary, this is a corrective signal. The emergence of "AI FinOps" as an institutional function -- with dedicated teams managing token budgets -- signals that AI spend is now competing directly with headcount in the finance cost base.
-
-**Theme 3 (Evolving): NIM Recovery Under Renewed Threat**
-KBRA documents a forty-three-basis-point NIM recovery from Q3 2024 to Q2 2026, driven primarily by declining deposit costs rather than rising asset yields. That improvement is now at risk. The September hike already re-introduced funding pressure; Goldman's March 2027 call means deposit repricing could run for another eighteen months.
-
----
-
-### Banking Finance-Function Metrics
-
-Average cost of total funding fell thirty-six basis points to one point eight seven percent in Q2 2026, and average cost of total deposits dropped thirty-one basis points to one point eight one percent over the same period from their Q3 2024 peaks. Average NIM increased to three point nine four percent in Q2 2026 from three point five one percent in Q3 2024, a forty-three-basis-point improvement, while earning-asset yields increased only modestly over the same period. Those funding cost gains are now squarely in the crosshairs of the renewed tightening cycle.
-
-Despite the relief banks enjoyed through easing deposit costs, the Fed's September hike and consequent October hold stand to reintroduce funding pressures and competition in the marketplace. With Goldman now forecasting a March 2027 follow-on, the deposit repricing clock resets again.
-
----
-
-### Regulatory Radar
-
-**Basel III Endgame:** No change since the June 18 comment-period close. As of September 30, 2026, no final rule appeared in the Federal Register. Compliance and finance teams at covered banks should treat the endgame as a proposal whose scope, calibration, and dates can still change. Implementation is diverging globally: the UK's PRA finalized its "Basel 3.1" package for January 2027 and the EU is phasing in temporary mitigations through 2029. The divergence itself is a CFO risk: banks with cross-border books face a patchwork of go-live dates rather than a synchronized international standard.
-
----
-
-### AI in Finance
-
-**The McKinsey Cost Warning (the day's dominant signal):** Banks worldwide are trying to curb the soaring cost of AI agents, as spending on the tokens that power them could easily reach twenty percent of total labor costs, according to McKinsey's Global Banking Annual Review. When AI agents are working and communicating with each other, tokens quickly add up, breaking traditional cost-management approaches.
-
-Some banks have already created "AI FinOps" teams to control spending, while increasingly focusing deployments on areas with the strongest expected returns. This is the clearest signal yet that AI in banking has moved from pilot enthusiasm to a disciplined ROI conversation.
-
-**The human oversight cost revelation:** When an agent performs a customer service task in banking, token costs account for only twenty to twenty-five percent of variable run costs, while human oversight accounts for seventy to seventy-five percent, with sixty percent of an agentic task's cost tied to refining answers rather than producing the first answer. This overturns the assumption that agentic AI primarily saves headcount -- supervision cost is currently the dominant cost driver.
-
-**Customer-facing AI as a deposit threat:** A McKinsey survey of forty-six thousand retail banking customers worldwide found that most already use AI to compare banking services, locate higher-yield savings accounts, and refinance or consolidate debt. Among those AI users, seventy-two percent said they would let a banking agent complete one financial task, though they would limit autonomous approvals to five hundred dollars. McKinsey notes that while AI agents may help banks raise revenue and reduce costs, they could also weigh on profits by moving deposits out of non-interest-bearing accounts and into higher-yielding ones.
-
-**Banks' institutional response:** In a recently released survey of seventy bankers, the Federal Reserve Bank of Dallas found that eleven point four percent said their institution or service provider had taken steps to restrict existing or prospective customers' AI agent activity on online banking platforms. More than a quarter of respondents said they did not know whether their institution had restricted AI agent activity, while thirty-eight point six percent said no restrictions had been implemented and were not planned.
-
-**CFO Agenda connection:** The convergence of token cost escalation and AI-driven deposit migration creates a double-sided CFO problem. On the cost side, uncontrolled agentic deployments in finance (FP&A, close, treasury) are eroding the efficiency savings they were meant to generate. On the revenue side, customer-facing AI is accelerating the deposit repricing that the September hike had already re-ignited. Banks need to manage both simultaneously.
-
-**OneStream Finance Agentic Layer:** OneStream recently announced the general availability of its Finance Agentic Layer, allowing CFO offices to deploy AI agents that interact directly with financial data models. This is a named, production-stage vendor move -- not a roadmap promise -- and directly relevant to bank finance-platform buying decisions.
-
----
-
-### CFO Agenda, FP&A, and Transformation Signals
-
-The Goldman March 2027 call is a planning event, not just a market data point. Goldman Sachs now sees twenty-five-basis-point Fed hikes in both December 2026 and March 2027, adding a third hike to the cycle after a third straight month of hot inflation, and David Mericle said the recent readings will lead most FOMC participants to signal a third hike in the December dot plot. Goldman now expects rate cuts to begin in December 2027, three months later than previously forecast, followed by additional cuts in March, June, and September 2028. Any bank CFO whose 2027 operating plan assumed a mid-year cut needs to rebuild that model today.
-
-Deloitte's Q4 2025 CFO Signals survey found that fifty-four percent of CFOs say integrating AI agents into their finance departments will be a top transformation priority in 2026, and eighty-seven percent believe AI will be extremely or very important to finance operations. But the McKinsey cost data now puts a price tag on that priority -- and it is not cheap.
-
-A Gartner report found that close to sixty percent of finance teams are piloting or implementing AI projects, while only seven percent of CFOs say those investments are having a strong impact. The gap between pilot breadth and demonstrated impact is the central governance challenge for bank finance transformation leaders heading into 2027 budget season.
-
----
-
-### Contrarian Insight
-
-The McKinsey report is being read as a cost-escalation warning. But the more strategically important finding is the deposit migration signal buried in the same report. Customer AI agents are already hunting for yield on behalf of depositors. Banks that restrict access to external AI agents -- the eleven percent doing so today -- are protecting their non-interest-bearing deposit base in the short term. But that is a defensive posture, not a strategy. The banks that build their own customer-facing AI agents, with controlled access and embedded product cross-sell, will shape where deposits flow rather than simply trying to dam them. For a CFO, this reframes AI platform investment from a cost-reduction project to a funding-economics defense.
-
----
-
-### Client Conversation Hooks
-
-1. **"Your 2027 NIM model assumes cuts starting when?"** Goldman now has the first cut in December 2027. If your client's plan has mid-2027 relief baked in, that model needs a rebuild -- and the deposit beta trajectory through eighteen more months of elevated rates is the core assumption to pressure-test.
-
-2. **"Have you sized your AI agent token budget?"** McKinsey says token costs could reach twenty percent of labor spend, and some banks are already building dedicated AI FinOps teams. Ask your client whether their finance transformation business case includes a token-cost assumption -- and whether the human oversight cost (seventy to seventy-five percent of agentic task costs) is in the model.
-
-3. **"What is your strategy if customer AI agents start routing your depositors to competitors?"** McKinsey's survey of forty-six thousand customers shows most already use AI to find higher-yield accounts. The banks blocking external agent access are buying time, not solving the problem. What is your client's answer?]]></description>
-      <itunes:summary>I now have comprehensive, fresh data across all required domains. Here are the genuinely new angles for November 11, 2026, not covered in prior episodes:
-
-1. **Goldman Sachs has just added a March 2027 hike to its forecast**, making it the first major bank to revise post-CPI. The rate-path implication for bank CFOs is now a peak of four point two five to four point five percent, with first cut deferred to December 2027. This is a materially different planning horizon than yesterday&#x27;s briefing.
-
-2. **The 50-basis-point December debate is entirely new territory**: Governor Waller opened the door to a supersized hike, with market odds briefly touching fifteen percent before settling near eleven percent. This is a new asymmetric risk for bank CFO scenario planning.
-
-3. **McKinsey&#x27;s Global Banking Annual Review (published November 10) drops a landmark warning**: AI agent token costs at banks could reach twenty percent of total labor costs, prompting a new institutional response -- dedicated &quot;AI FinOps&quot; teams. This is a completely new angle on AI ROI at banks.
-
-4. **Dallas Fed survey (October 27 to November 4)**: Eleven point four percent of banks have already restricted customer AI agent access to online banking. The funding cost secondary effect of customer-facing AI is a new and underexplored angle.
-
-5. **Basel III Endgame**: No final rule as of September 30, 2026 -- finalization in Q4 2026 still the target, but this is unchanged. One line and move on.
-
-6. **KBRA data point**: Average bank NIM hit three point nine four percent in Q2 2026, up forty-three basis points from the Q3 2024 trough -- but the September hike and now December&#x27;s near-certain move threaten to re-widen deposit cost spreads. This reversal story is fresh.
-
----
-
-## Finance Pulse | Wednesday, November 11, 2026
-
-**Bottom line: Goldman Sachs became the first major bank to add a March 2027 hike to its Fed forecast this morning, extending the peak funds rate to as high as four point two five to four point five percent and deferring first rate cuts to December 2027 -- a planning-horizon shift that invalidates most bank CFO NIM and deposit-cost models built in Q3; simultaneously, McKinsey&#x27;s new Global Banking Annual Review warns that AI agent token spending at banks could reach twenty percent of total labor costs, triggering a new institutional discipline called &quot;AI FinOps&quot; that is fast becoming the most consequential finance-function operating model question of the cycle.**
-
----
-
-### Top Takeaways
-
-1. Goldman Sachs has added a March 2027 rate hike to its forecast after the third consecutive month of above-consensus inflation, pushing its projected peak funds rate to four point two five to four point five percent and deferring the first cut to December 2027 -- the most hawkish major-bank call now on the table.
-2. The December meeting is no longer just a twenty-five-basis-point certainty: Governor Waller explicitly said fifty basis points &quot;should be considered&quot; if inflation stays hot, briefly pushing supersized hike odds to fifteen percent and permanently changing the CFO scenario-planning distribution.
-3. McKinsey&#x27;s Global Banking Annual Review (published November 10) finds that AI agent token costs at banks could reach twenty percent of total labor costs, with banks now forming dedicated &quot;AI FinOps&quot; teams to manage spending -- a structural shift in how finance transformation investments are governed and budgeted.
-4. KBRA data shows average bank NIM recovered to three point nine four percent in Q2 2026 from its three point five one percent trough -- but the resuming hike cycle threatens to re-accelerate deposit repricing and erode those gains through 2027.
-5. A Dallas Fed survey of seventy bankers finds eleven point four percent of institutions have already restricted customer AI agent access to online banking systems -- and McKinsey warns those same customer AI agents are already being used to hunt for higher-yield savings accounts, creating a new and AI-driven deposit migration risk.
-
----
-
-### Key Themes
-
-**Theme 1 (New): The 50bps December Debate Changes CFO Scenario Architecture**
-Until yesterday, bank CFOs were stress-testing one scenario: a twenty-five-basis-point December hike followed by a possible pause. The opening of a fifty-basis-point debate by a voting Fed governor introduces a genuinely asymmetric risk. For a CFO building the 2027 budget, the difference between a four percent and four point five percent terminal rate is not marginal -- it reshapes deposit beta assumptions, funding mix optimization, and the entire NIM trajectory.
-
-**Theme 2 (New): AI Agent Costs as a Finance P&amp;L Line**
-McKinsey&#x27;s finding that token costs could hit twenty percent of labor spend reframes AI in finance from a capability question to a cost-structure question. For bank CFOs who have been authorizing pilot expansions on the assumption that agentic AI is fundamentally deflationary, this is a corrective signal. The emergence of &quot;AI FinOps&quot; as an institutional function -- with dedicated teams managing token budgets -- signals that AI spend is now competing directly with headcount in the finance cost base.
-
-**Theme 3 (Evolving): NIM Recovery Under Renewed Threat**
-KBRA documents a forty-three-basis-point NIM recovery from Q3 2024 to Q2 2026, driven primarily by declining deposit costs rather than rising asset yields. That improvement is now at risk. The September hike already re-introduced funding pressure; Goldman&#x27;s March 2027 call means deposit repricing could run for another eighteen months.
-
----
-
-### Banking Finance-Function Metrics
-
-Average cost of total funding fell thirty-six basis points to one point eight seven percent in Q2 2026, and average cost of total deposits dropped thirty-one basis points to one point eight one percent over the same period from their Q3 2024 peaks. Average NIM increased to three point nine four percent in Q2 2026 from three point five one percent in Q3 2024, a forty-three-basis-point improvement, while earning-asset yields increased only modestly over the same period. Those funding cost gains are now squarely in the crosshairs of the renewed tightening cycle.
-
-Despite the relief banks enjoyed through easing deposit costs, the Fed&#x27;s September hike and consequent October hold stand to reintroduce funding pressures and competition in the marketplace. With Goldman now forecasting a March 2027 follow-on, the deposit repricing clock resets again.
-
----
-
-### Regulatory Radar
-
-**Basel III Endgame:** No change since the June 18 comment-period close. As of September 30, 2026, no final rule appeared in the Federal Register. Compliance and finance teams at covered banks should treat the endgame as a proposal whose scope, calibration, and dates can still change. Implementation is diverging globally: the UK&#x27;s PRA finalized its &quot;Basel 3.1&quot; package for January 2027 and the EU is phasing in temporary mitigations through 2029. The divergence itself is a CFO risk: banks with cross-border books face a patchwork of go-live dates rather than a synchronized international standard.
-
----
-
-### AI in Finance
-
-**The McKinsey Cost Warning (the day&#x27;s dominant signal):** Banks worldwide are trying to curb the soaring cost of AI agents, as spending on the tokens that power them could easily reach twenty percent of total labor costs, according to McKinsey&#x27;s Global Banking Annual Review. When AI agents are working and communicating with each other, tokens quickly add up, breaking traditional cost-management approaches.
-
-Some banks have already created &quot;AI FinOps&quot; teams to control spending, while increasingly focusing deployments on areas with the strongest expected returns. This is the clearest signal yet that AI in banking has moved from pilot enthusiasm to a disciplined ROI conversation.
-
-**The human oversight cost revelation:** When an agent performs a customer service task in banking, token costs account for only twenty to twenty-five percent of variable run costs, while human oversight accounts for seventy to seventy-five percent, with sixty percent of an agentic task&#x27;s cost tied to refining answers rather than producing the first answer. This overturns the assumption that agentic AI primarily saves headcount -- supervision cost is currently the dominant cost driver.
-
-**Customer-facing AI as a deposit threat:** A McKinsey survey of forty-six thousand retail banking customers worldwide found that most already use AI to compare banking services, locate higher-yield savings accounts, and refinance or consolidate debt. Among those AI users, seventy-two percent said they would let a banking agent complete one financial task, though they would limit autonomous approvals to five hundred dollars. McKinsey notes that while AI agents may help banks raise revenue and reduce costs, they could also weigh on profits by moving deposits out of non-interest-bearing accounts and into higher-yielding ones.
-
-**Banks&#x27; institutional response:** In a recently released survey of seventy bankers, the Federal Reserve Bank of Dallas found that eleven point four percent said their institution or service provider had taken steps to restrict existing or prospective customers&#x27; AI agent activity on online banking platforms. More than a quarter of respondents said they did not know whether their institution had restricted AI agent activity, while thirty-eight point six percent said no restrictions had been implemented and were not planned.
-
-**CFO Agenda connection:** The convergence of token cost escalation and AI-driven deposit migration creates a double-sided CFO problem. On the cost side, uncontrolled agentic deployments in finance (FP&amp;A, close, treasury) are eroding the efficiency savings they were meant to generate. On the revenue side, customer-facing AI is accelerating the deposit repricing that the September hike had already re-ignited. Banks need to manage both simultaneously.
-
-**OneStream Finance Agentic Layer:** OneStream recently announced the general availability of its Finance Agentic Layer, allowing CFO offices to deploy AI agents that interact directly with financial data models. This is a named, production-stage vendor move -- not a roadmap promise -- and directly relevant to bank finance-platform buying decisions.
-
----
-
-### CFO Agenda, FP&amp;A, and Transformation Signals
-
-The Goldman March 2027 call is a planning event, not just a market data point. Goldman Sachs now sees twenty-five-basis-point Fed hikes in both December 2026 and March 2027, adding a third hike to the cycle after a third straight month of hot inflation, and David Mericle said the recent readings will lead most FOMC participants to signal a third hike in the December dot plot. Goldman now expects rate cuts to begin in December 2027, three months later than previously forecast, followed by additional cuts in March, June, and September 2028. Any bank CFO whose 2027 operating plan assumed a mid-year cut needs to rebuild that model today.
-
-Deloitte&#x27;s Q4 2025 CFO Signals survey found that fifty-four percent of CFOs say integrating AI agents into their finance departments will be a top transformation priority in 2026, and eighty-seven percent believe AI will be extremely or very important to finance operations. But the McKinsey cost data now puts a price tag on that priority -- and it is not cheap.
-
-A Gartner report found that close to sixty percent of finance teams are piloting or implementing AI projects, while only seven percent of CFOs say those investments are having a strong impact. The gap between pilot breadth and demonstrated impact is the central governance challenge for bank finance transformation leaders heading into 2027 budget season.
-
----
-
-### Contrarian Insight
-
-The McKinsey report is being read as a cost-escalation warning. But the more strategically important finding is the deposit migration signal buried in the same report. Customer AI agents are already hunting for yield on behalf of depositors. Banks that restrict access to external AI agents -- the eleven percent doing so today -- are protecting their non-interest-bearing deposit base in the short term. But that is a defensive posture, not a strategy. The banks that build their own customer-facing AI agents, with controlled access and embedded product cross-sell, will shape where deposits flow rather than simply trying to dam them. For a CFO, this reframes AI platform investment from a cost-reduction project to a funding-economics defense.
-
----
-
-### Client Conversation Hooks
-
-1. **&quot;Your 2027 NIM model assumes cuts starting when?&quot;** Goldman now has the first cut in December 2027. If your client&#x27;s plan has mid-2027 relief baked in, that model needs a rebuild -- and the deposit beta trajectory through eighteen more months of elevated rates is the core assumption to pressure-test.
-
-2. **&quot;Have you sized your AI agent token budget?&quot;** McKinsey says token costs could reach twenty percent of labor spend, and some banks are already building dedicated AI FinOps teams. Ask your client whether their finance transformation business case includes a token-cost assumption -- and whether the human oversight cost (seventy to seventy-five percent of agentic task costs) is in the model.
-
-3. **&quot;What is your strategy if customer AI agents start routing your depositors to competitors?&quot;** McKinsey&#x27;s survey of forty-six thousand customers shows most already use AI to find higher-yield accounts. The banks blocking external agent access are buying time, not solving the problem. What is your client&#x27;s answer?</itunes:summary>
-      <pubDate>Wed, 11 Nov 2026 04:46:00 -0500</pubDate>
-      <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-11-11.mp3" length="6248876" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-11.mp3</guid>
-      <itunes:duration>6:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

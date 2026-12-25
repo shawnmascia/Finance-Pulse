@@ -15,7 +15,227 @@
       <itunes:email>shawn.mascia@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://shawnmascia.github.io/Finance-Pulse/cover.jpg"/>
-    <lastBuildDate>Thu, 24 Dec 2026 09:49:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:14:49 +0000</lastBuildDate>
+    <item>
+      <title>Finance Pulse - Dec 25, 2026</title>
+      <description><![CDATA[Good. I now have rich, fresh material across all required domains as of Christmas Day, December 25, 2026. Let me synthesize carefully, flagging only what is genuinely new since the recent episode recaps, and build both outputs.
+
+---
+
+## Finance Pulse | Friday, December 25, 2026
+
+**Bottom line: The yield curve has quietly re-flattened to near-inversion territory after the Fed's hawkish December dot plot projected a four-point-six-percent end-2027 rate, Basel III Endgame is now legally final, and an uncomfortable new governance gap has opened between banks deploying AI and banks actually governing it.**
+
+---
+
+### Top Takeaways
+
+1. The 10-year Treasury re-crossed five percent and the 1-year yield surged to four-point-seven-four percent, compressing the 1s/10s spread to just twenty-four basis points and raising the real possibility of re-inversion for the first time since 2024.
+2. The December FOMC dot plot shifted the 2027 median federal funds rate up a full fifty basis points from September to four-point-six-two-five percent, with nearly half of participants projecting three hikes in 2027 rather than two.
+3. Basel III Endgame is legally settled: the final rule was published December 10, with an effective date of January 1, 2028, activating a live thirteen-month implementation clock for every Category I through IV bank.
+4. A new survey of three hundred banking executives finds ninety-nine percent of institutions use AI in decision-making, but only eighteen percent have operational AI governance frameworks in place.
+5. The Fed separately announced it will hold the G-SIB additional capital requirement at 2026 levels through December 31, 2027, until the revised final rule takes effect.
+
+---
+
+### Three Key Themes
+
+**Theme 1 (New): The 1s/10s Spread Approaching Re-Inversion**
+The 1-year Treasury yield hit four-point-seven-four percent, its highest since August 2024, driven by the Fed's rate hikes in September and December and its hawkish messaging about multiple additional hikes in 2027. With the 1-year at four-point-seven-four and the 10-year near four-point-nine-eight, the spread between them has compressed to just twenty-four basis points, putting the curve a few rough trading sessions away from re-inverting. This is a qualitatively different signal from the flat-but-positive curve discussed in prior episodes: a re-inversion at the front end, driven by rate hikes rather than a flight-to-safety rally, is a pure NIM headwind with no silver lining for asset-sensitive super-regionals.
+
+**Theme 2 (Evolving): The December SEP Recalibrates the Entire 2027 Planning Corridor**
+The December Summary of Economic Projections included upward revisions in the direction of stronger growth and higher inflation in 2027, with the most notable change a sizable upward revision to 2026 growth. The median participant now projects two additional twenty-five-basis-point hikes in 2027, lifting the end-2027 rate to four-point-six-two-five percent, compared with no change projected in September. The median projected rate for end-2027 rose to four-point-six percent, and nearly half of participants projected three hikes rather than two. The planning implication: CFOs building 2027 budgets off a stable-or-falling rate assumption must revisit both their deposit cost trajectory and their asset repricing models.
+
+**Theme 3 (New): Basel III Endgame Enters Its Implementation Window**
+On December 10, 2026, the Federal Reserve Board, the OCC, and the FDIC jointly issued a final rule substantially revising the risk-based regulatory capital framework. The Final Rule becomes effective January 1, 2028, with an optional six-month deferral for the revised market risk and CVA frameworks. Perhaps the most structurally significant change is the elimination of the dual-stack capital calculation; only Category I and II banking organizations must now use the expanded risk-based approach, while Category III and IV banks move to the revised standardized approach or elective ERBA on a single stack. The dual-stack elimination is the operational work item that most directly touches finance-function data architecture, as banks previously maintained two parallel RWA calculation engines.
+
+---
+
+### Banking Finance-Function
+
+**NIM and the Deposit Cost Squeeze**
+Regions Financial is guiding to a fourth-quarter 2026 NIM of approximately three-point-seven-zero percent, with deposit costs expected to remain mostly stable quarter-over-quarter on disciplined pricing, and a terminal rising-rate beta in the mid-to-high thirties percent range. That deposit beta guidance is the critical variable: at the mid-thirties, Regions is implying its deposit base is absorbing less than forty cents of every rate-hike dollar, a relatively favorable position that may not be replicable if the Fed delivers two or three more hikes in 2027.
+
+**The Universal Bank NII Gap**
+JPMorgan expects net interest income excluding Markets of one hundred seven billion dollars in 2027, up from ninety-seven-point-two billion in 2026. Bank of America anticipates NII growth of at least eight percent in 2027, supported by fixed-rate asset repricing and balance-sheet growth. The Fed's hawkish outlook could give large banks a structural advantage in 2027 through stronger deposit franchises and diversified revenue, while regional lenders face greater pressure from deposit competition, CRE exposure, and deteriorating credit quality if borrowing costs remain elevated.
+
+**G-SIB Surcharge Held Flat**
+The Federal Reserve Board announced that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect. This freeze removes one variable from the capital planning cycle for the universal banks but means their finance and risk teams cannot rely on surcharge relief to free up capital ahead of the January 2028 Basel effective date.
+
+---
+
+### Regulatory Radar
+
+**Basel III: The Thirteen-Month Clock**
+On December 10, 2026, the FDIC, the Fed, and the OCC issued a joint final risk-based capital rule consolidating the two March 2026 capital proposals, and the Fed issued a separate final G-SIB surcharge rule. The final rule takes effect January 1, 2028. For Category I and II banks, the net capital impact works out to a negative four-point-one percent on CET1 from the Basel III rule combined with relief from the G-SIB surcharge and stress tests. For Category III and IV banks, the revised standardized approach and AOCI inclusion combine for a negative five-point-two percent net CET1 impact.
+
+The critical new transformation demand this creates: the dual-stack elimination means banks that built separate SA and advanced-approaches RWA engines must now rationalize or retire one of them before January 2028. That is a data architecture and regulatory reporting workload, not just a capital math exercise. For super-regionals in Category III and IV, it also means revisiting AOCI treatment election decisions immediately.
+
+**FOMC Minutes December 30**
+The FOMC minutes for the December 8-9 meeting are due on Wednesday, December 30, 2026, at two o'clock ET. Governor Waller on December 11 reads the median as two more hikes in 2027, Goolsbee on December 11 says progress on inflation has stalled, and Williams on December 15 called some further tightening likely appropriate in 2027. The minutes will reveal whether the committee explicitly discussed January 2027 as a live meeting, which is the threshold question for near-term asset-liability positioning.
+
+---
+
+### AI in Finance
+
+**The Governance Gap Is Now Quantified**
+An October 2026 survey of three hundred banking executives reported by Global Finance Magazine finds that while ninety-nine percent of institutions use AI in decision-making, only eighteen percent have operational AI governance in place. The gap represents meaningful risk in a sector generating an estimated seventy-five billion dollars in institutional banking revenue from AI-native products by 2030. This is the clearest data point yet separating deployment speed from governance maturity, and it creates a direct CFO agenda item: before the next exam cycle, risk and finance need to co-own an AI governance framework that covers both the revenue-generating and the internal-process deployments.
+
+**The Demonstrability Problem**
+In Europe, forty-two percent of CFOs are actively using AI to transform accounts payable, receivable, and invoice matching, and forty percent for management reporting and variance analysis. Yet when asked whether they can demonstrate AI's impact to their boards, fifty percent of finance chiefs say the technology's impact is not yet measurable in their finance function. The buying signal here: banks that are moving from "AI deployed" to "AI ROI demonstrated" are now the target market for governance, audit trail, and outcome-measurement tooling, not just the initial workflow automation platforms.
+
+**Agentic AI: Maturity Conditions Have Arrived**
+Gartner predicts forty percent of enterprise applications will be integrated with task-specific AI agents by end of 2026, up from less than five percent in 2025. Three factors converging in 2026 have made agentic AI actually deployable for finance teams: data infrastructure maturity with real-time ERP and HRIS integrations, improved LLM reasoning across financial data structures, and governance tooling including audit logs and role-based permissions. For bank CFOs, the actionable question is no longer whether agentic AI works -- it is which workflows are ready for agent deployment given the institution's data and governance maturity. Workday Illuminate is rolling out planning data exploration, audit evidence collection, and payroll operations agents through 2026, operating within Workday's roles and permissions framework.
+
+**AI Financial Architecture at UBS**
+A transformation project manager at UBS published a December 2026 piece arguing that AI financial architecture needs more than dashboards, and that shared identifiers are the connective tissue linking AI costs, ledger entries, and business outcomes. This is a practitioner signal from a global bank that the internal data model -- specifically the tagging and mapping of AI-related spend to business results -- is becoming the gating constraint on demonstrating ROI, not the AI tooling itself.
+
+**AI Spend Governance as a Finance Function Problem**
+A December 8 piece on how to govern AI spending without restricting experimentation focuses on progressive controls and meaningful measures of value. The finance function is increasingly being asked to own the internal governance of AI investment, not just deploy AI within finance. That is a new mandate that stretches the controller and FP&A team's scope in a way most banks have not yet resourced.
+
+---
+
+### CFO Agenda, FP&A, and Transformation Signals
+
+**The Rate Re-Inversion Scenario Needs a Scenario**
+The near-inversion of the 1s/10s spread is not in most banks' base-case 2027 budgets. CFOs should pressure-test NIM under a re-inversion scenario where the front end rises another twenty-five to fifty basis points in January-March while the long end holds near five percent. That scenario produces a structurally different NII outcome than either the flat curve or the gentle bear-steepener most planning models assume.
+
+**The Basel Dual-Stack Retirement Is a 2027 Finance Workload**
+The elimination of the dual-stack RWA calculation is not a 2028 problem -- it is a 2027 data, systems, and regulatory reporting workload. Banks need to identify by mid-2027 which of their two RWA calculation engines they are retiring, what data feeds are unique to that engine, and what reporting forms will change. This is a finance transformation catalyst with a hard deadline.
+
+**The AI Governance Mandate Creates a New CFO Ownership Claim**
+The eighteen-percent governance figure from Global Finance creates a question every transformation consultant should raise with banking clients: who owns AI governance for internal finance processes? In most banks the answer today is "nobody clearly." The CFO is the natural owner given the intersection of model risk, financial controls, and regulatory reporting -- and the first mover advantage goes to the finance function that defines this ownership before the OCC or the FDIC defines it for them.
+
+**Wolters Kluwer's AI-NII Integration Signal**
+Wolters Kluwer hosted a December 9 session on transforming banking FP&A with AI and scenario planning, emphasizing the need to connect forecasting, balance sheet planning, and performance management in a single platform, and to assess changing market conditions through advanced scenario analysis. The stated goal was for Finance, FP&A, and ALM teams to work from a single set of assumptions to improve forecasting accuracy and strengthen transparency. The vendor move here is deliberate: in a rising-and-flattening rate environment, the sale is "consolidate your rate-scenario modeling, NII forecasting, and planning in one platform" rather than "automate your close." Banks that have already bought an EPM platform but kept ALM in a separate system are the specific target segment.
+
+---
+
+### Contrarian Insight
+
+The consensus framing is that the Fed's hawkish pivot is good for bank NIM. But the specific curve shape emerging -- front end rising faster than the long end, compressing or potentially inverting the 1s/10s spread -- is the worst possible shape for a bank that has re-positioned as asset-sensitive over the last eighteen months. Asset sensitivity pays when rates rise and the curve steepens. It costs when the front end rises and the long end is anchored near five percent, because deposit repricing accelerates while new loan yields on longer fixed-rate products barely move. The super-regionals that publicly celebrated their asset-sensitive positioning in Q3 2026 earnings calls may find that by Q2 2027 that positioning has become a liability rather than an advantage.
+
+---
+
+### Client Conversation Hooks
+
+1. **The dual-stack retirement clock:** With Basel III Endgame final and effective January 1, 2028, what is your client's plan for retiring its advanced-approaches RWA calculation engine and rationalizing the data feeds and reporting forms that go with it? This is a thirteen-month window and most Category III and IV banks have not started.
+
+2. **The AI governance ownership gap:** With ninety-nine percent of banks using AI in decisions but only eighteen percent having operational governance, who at your client owns AI governance for finance processes? The CFO is the natural owner, and the first mover gets to write the framework before the regulators do.
+
+3. **The re-inversion NIM scenario:** Has your client modeled NIM under a yield-curve re-inversion driven by front-end hikes rather than long-end rally? If the 1s/10s spread goes negative in Q1 2027, what does that do to their asset-sensitivity advantage and their 2027 NII guidance?]]></description>
+      <itunes:summary>Good. I now have rich, fresh material across all required domains as of Christmas Day, December 25, 2026. Let me synthesize carefully, flagging only what is genuinely new since the recent episode recaps, and build both outputs.
+
+---
+
+## Finance Pulse | Friday, December 25, 2026
+
+**Bottom line: The yield curve has quietly re-flattened to near-inversion territory after the Fed&#x27;s hawkish December dot plot projected a four-point-six-percent end-2027 rate, Basel III Endgame is now legally final, and an uncomfortable new governance gap has opened between banks deploying AI and banks actually governing it.**
+
+---
+
+### Top Takeaways
+
+1. The 10-year Treasury re-crossed five percent and the 1-year yield surged to four-point-seven-four percent, compressing the 1s/10s spread to just twenty-four basis points and raising the real possibility of re-inversion for the first time since 2024.
+2. The December FOMC dot plot shifted the 2027 median federal funds rate up a full fifty basis points from September to four-point-six-two-five percent, with nearly half of participants projecting three hikes in 2027 rather than two.
+3. Basel III Endgame is legally settled: the final rule was published December 10, with an effective date of January 1, 2028, activating a live thirteen-month implementation clock for every Category I through IV bank.
+4. A new survey of three hundred banking executives finds ninety-nine percent of institutions use AI in decision-making, but only eighteen percent have operational AI governance frameworks in place.
+5. The Fed separately announced it will hold the G-SIB additional capital requirement at 2026 levels through December 31, 2027, until the revised final rule takes effect.
+
+---
+
+### Three Key Themes
+
+**Theme 1 (New): The 1s/10s Spread Approaching Re-Inversion**
+The 1-year Treasury yield hit four-point-seven-four percent, its highest since August 2024, driven by the Fed&#x27;s rate hikes in September and December and its hawkish messaging about multiple additional hikes in 2027. With the 1-year at four-point-seven-four and the 10-year near four-point-nine-eight, the spread between them has compressed to just twenty-four basis points, putting the curve a few rough trading sessions away from re-inverting. This is a qualitatively different signal from the flat-but-positive curve discussed in prior episodes: a re-inversion at the front end, driven by rate hikes rather than a flight-to-safety rally, is a pure NIM headwind with no silver lining for asset-sensitive super-regionals.
+
+**Theme 2 (Evolving): The December SEP Recalibrates the Entire 2027 Planning Corridor**
+The December Summary of Economic Projections included upward revisions in the direction of stronger growth and higher inflation in 2027, with the most notable change a sizable upward revision to 2026 growth. The median participant now projects two additional twenty-five-basis-point hikes in 2027, lifting the end-2027 rate to four-point-six-two-five percent, compared with no change projected in September. The median projected rate for end-2027 rose to four-point-six percent, and nearly half of participants projected three hikes rather than two. The planning implication: CFOs building 2027 budgets off a stable-or-falling rate assumption must revisit both their deposit cost trajectory and their asset repricing models.
+
+**Theme 3 (New): Basel III Endgame Enters Its Implementation Window**
+On December 10, 2026, the Federal Reserve Board, the OCC, and the FDIC jointly issued a final rule substantially revising the risk-based regulatory capital framework. The Final Rule becomes effective January 1, 2028, with an optional six-month deferral for the revised market risk and CVA frameworks. Perhaps the most structurally significant change is the elimination of the dual-stack capital calculation; only Category I and II banking organizations must now use the expanded risk-based approach, while Category III and IV banks move to the revised standardized approach or elective ERBA on a single stack. The dual-stack elimination is the operational work item that most directly touches finance-function data architecture, as banks previously maintained two parallel RWA calculation engines.
+
+---
+
+### Banking Finance-Function
+
+**NIM and the Deposit Cost Squeeze**
+Regions Financial is guiding to a fourth-quarter 2026 NIM of approximately three-point-seven-zero percent, with deposit costs expected to remain mostly stable quarter-over-quarter on disciplined pricing, and a terminal rising-rate beta in the mid-to-high thirties percent range. That deposit beta guidance is the critical variable: at the mid-thirties, Regions is implying its deposit base is absorbing less than forty cents of every rate-hike dollar, a relatively favorable position that may not be replicable if the Fed delivers two or three more hikes in 2027.
+
+**The Universal Bank NII Gap**
+JPMorgan expects net interest income excluding Markets of one hundred seven billion dollars in 2027, up from ninety-seven-point-two billion in 2026. Bank of America anticipates NII growth of at least eight percent in 2027, supported by fixed-rate asset repricing and balance-sheet growth. The Fed&#x27;s hawkish outlook could give large banks a structural advantage in 2027 through stronger deposit franchises and diversified revenue, while regional lenders face greater pressure from deposit competition, CRE exposure, and deteriorating credit quality if borrowing costs remain elevated.
+
+**G-SIB Surcharge Held Flat**
+The Federal Reserve Board announced that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect. This freeze removes one variable from the capital planning cycle for the universal banks but means their finance and risk teams cannot rely on surcharge relief to free up capital ahead of the January 2028 Basel effective date.
+
+---
+
+### Regulatory Radar
+
+**Basel III: The Thirteen-Month Clock**
+On December 10, 2026, the FDIC, the Fed, and the OCC issued a joint final risk-based capital rule consolidating the two March 2026 capital proposals, and the Fed issued a separate final G-SIB surcharge rule. The final rule takes effect January 1, 2028. For Category I and II banks, the net capital impact works out to a negative four-point-one percent on CET1 from the Basel III rule combined with relief from the G-SIB surcharge and stress tests. For Category III and IV banks, the revised standardized approach and AOCI inclusion combine for a negative five-point-two percent net CET1 impact.
+
+The critical new transformation demand this creates: the dual-stack elimination means banks that built separate SA and advanced-approaches RWA engines must now rationalize or retire one of them before January 2028. That is a data architecture and regulatory reporting workload, not just a capital math exercise. For super-regionals in Category III and IV, it also means revisiting AOCI treatment election decisions immediately.
+
+**FOMC Minutes December 30**
+The FOMC minutes for the December 8-9 meeting are due on Wednesday, December 30, 2026, at two o&#x27;clock ET. Governor Waller on December 11 reads the median as two more hikes in 2027, Goolsbee on December 11 says progress on inflation has stalled, and Williams on December 15 called some further tightening likely appropriate in 2027. The minutes will reveal whether the committee explicitly discussed January 2027 as a live meeting, which is the threshold question for near-term asset-liability positioning.
+
+---
+
+### AI in Finance
+
+**The Governance Gap Is Now Quantified**
+An October 2026 survey of three hundred banking executives reported by Global Finance Magazine finds that while ninety-nine percent of institutions use AI in decision-making, only eighteen percent have operational AI governance in place. The gap represents meaningful risk in a sector generating an estimated seventy-five billion dollars in institutional banking revenue from AI-native products by 2030. This is the clearest data point yet separating deployment speed from governance maturity, and it creates a direct CFO agenda item: before the next exam cycle, risk and finance need to co-own an AI governance framework that covers both the revenue-generating and the internal-process deployments.
+
+**The Demonstrability Problem**
+In Europe, forty-two percent of CFOs are actively using AI to transform accounts payable, receivable, and invoice matching, and forty percent for management reporting and variance analysis. Yet when asked whether they can demonstrate AI&#x27;s impact to their boards, fifty percent of finance chiefs say the technology&#x27;s impact is not yet measurable in their finance function. The buying signal here: banks that are moving from &quot;AI deployed&quot; to &quot;AI ROI demonstrated&quot; are now the target market for governance, audit trail, and outcome-measurement tooling, not just the initial workflow automation platforms.
+
+**Agentic AI: Maturity Conditions Have Arrived**
+Gartner predicts forty percent of enterprise applications will be integrated with task-specific AI agents by end of 2026, up from less than five percent in 2025. Three factors converging in 2026 have made agentic AI actually deployable for finance teams: data infrastructure maturity with real-time ERP and HRIS integrations, improved LLM reasoning across financial data structures, and governance tooling including audit logs and role-based permissions. For bank CFOs, the actionable question is no longer whether agentic AI works -- it is which workflows are ready for agent deployment given the institution&#x27;s data and governance maturity. Workday Illuminate is rolling out planning data exploration, audit evidence collection, and payroll operations agents through 2026, operating within Workday&#x27;s roles and permissions framework.
+
+**AI Financial Architecture at UBS**
+A transformation project manager at UBS published a December 2026 piece arguing that AI financial architecture needs more than dashboards, and that shared identifiers are the connective tissue linking AI costs, ledger entries, and business outcomes. This is a practitioner signal from a global bank that the internal data model -- specifically the tagging and mapping of AI-related spend to business results -- is becoming the gating constraint on demonstrating ROI, not the AI tooling itself.
+
+**AI Spend Governance as a Finance Function Problem**
+A December 8 piece on how to govern AI spending without restricting experimentation focuses on progressive controls and meaningful measures of value. The finance function is increasingly being asked to own the internal governance of AI investment, not just deploy AI within finance. That is a new mandate that stretches the controller and FP&amp;A team&#x27;s scope in a way most banks have not yet resourced.
+
+---
+
+### CFO Agenda, FP&amp;A, and Transformation Signals
+
+**The Rate Re-Inversion Scenario Needs a Scenario**
+The near-inversion of the 1s/10s spread is not in most banks&#x27; base-case 2027 budgets. CFOs should pressure-test NIM under a re-inversion scenario where the front end rises another twenty-five to fifty basis points in January-March while the long end holds near five percent. That scenario produces a structurally different NII outcome than either the flat curve or the gentle bear-steepener most planning models assume.
+
+**The Basel Dual-Stack Retirement Is a 2027 Finance Workload**
+The elimination of the dual-stack RWA calculation is not a 2028 problem -- it is a 2027 data, systems, and regulatory reporting workload. Banks need to identify by mid-2027 which of their two RWA calculation engines they are retiring, what data feeds are unique to that engine, and what reporting forms will change. This is a finance transformation catalyst with a hard deadline.
+
+**The AI Governance Mandate Creates a New CFO Ownership Claim**
+The eighteen-percent governance figure from Global Finance creates a question every transformation consultant should raise with banking clients: who owns AI governance for internal finance processes? In most banks the answer today is &quot;nobody clearly.&quot; The CFO is the natural owner given the intersection of model risk, financial controls, and regulatory reporting -- and the first mover advantage goes to the finance function that defines this ownership before the OCC or the FDIC defines it for them.
+
+**Wolters Kluwer&#x27;s AI-NII Integration Signal**
+Wolters Kluwer hosted a December 9 session on transforming banking FP&amp;A with AI and scenario planning, emphasizing the need to connect forecasting, balance sheet planning, and performance management in a single platform, and to assess changing market conditions through advanced scenario analysis. The stated goal was for Finance, FP&amp;A, and ALM teams to work from a single set of assumptions to improve forecasting accuracy and strengthen transparency. The vendor move here is deliberate: in a rising-and-flattening rate environment, the sale is &quot;consolidate your rate-scenario modeling, NII forecasting, and planning in one platform&quot; rather than &quot;automate your close.&quot; Banks that have already bought an EPM platform but kept ALM in a separate system are the specific target segment.
+
+---
+
+### Contrarian Insight
+
+The consensus framing is that the Fed&#x27;s hawkish pivot is good for bank NIM. But the specific curve shape emerging -- front end rising faster than the long end, compressing or potentially inverting the 1s/10s spread -- is the worst possible shape for a bank that has re-positioned as asset-sensitive over the last eighteen months. Asset sensitivity pays when rates rise and the curve steepens. It costs when the front end rises and the long end is anchored near five percent, because deposit repricing accelerates while new loan yields on longer fixed-rate products barely move. The super-regionals that publicly celebrated their asset-sensitive positioning in Q3 2026 earnings calls may find that by Q2 2027 that positioning has become a liability rather than an advantage.
+
+---
+
+### Client Conversation Hooks
+
+1. **The dual-stack retirement clock:** With Basel III Endgame final and effective January 1, 2028, what is your client&#x27;s plan for retiring its advanced-approaches RWA calculation engine and rationalizing the data feeds and reporting forms that go with it? This is a thirteen-month window and most Category III and IV banks have not started.
+
+2. **The AI governance ownership gap:** With ninety-nine percent of banks using AI in decisions but only eighteen percent having operational governance, who at your client owns AI governance for finance processes? The CFO is the natural owner, and the first mover gets to write the framework before the regulators do.
+
+3. **The re-inversion NIM scenario:** Has your client modeled NIM under a yield-curve re-inversion driven by front-end hikes rather than long-end rally? If the 1s/10s spread goes negative in Q1 2027, what does that do to their asset-sensitivity advantage and their 2027 NII guidance?</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 05:11:27 -0500</pubDate>
+      <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-12-25.mp3" length="7469612" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-25.mp3</guid>
+      <itunes:duration>7:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Finance Pulse - Dec 24, 2026</title>
       <description><![CDATA[I now have strong, fresh material across all required domains. Let me identify what is genuinely new for December 24, 2026 that has NOT appeared in prior episode recaps, and build both outputs carefully.
@@ -5804,196 +6024,6 @@ The prevailing narrative is that the December hike is the terminal rate event an
       <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-11-16.mp3" length="7419308" type="audio/mpeg"/>
       <guid isPermaLink="false">2026-11-16.mp3</guid>
       <itunes:duration>7:43</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Finance Pulse - Nov 13, 2026</title>
-      <description><![CDATA[I now have comprehensive fresh data across all required domains. Let me compile both outputs with what is genuinely new for November 13, 2026.
-
----
-
-## Finance Pulse | Friday, November 13, 2026
-
-**Bottom line: Today's October PPI release, arriving with a consensus forecast of six point six percent year-over-year and sitting squarely on the Fed's desk before December ninth, is the week's closing data punch; New York Fed President Williams speaks this evening as the first permanent FOMC voter to address markets after the hot CPI, and what he says about the fifty-basis-point door will define the weekend rate narrative -- meanwhile the super-regional cohort is absorbing a new and underappreciated balance-sheet shock as rising long-end yields drove a one point six billion dollar AOCI hit at Fifth Third alone, a harbinger of the Q4 mark-to-market pressure CFOs across the cohort are quietly modeling right now.**
-
----
-
-### Top Takeaways
-
-1. **Today's October PPI is the week's last inflation data point before the December ninth Fed decision.** Consensus expects headline producer prices at six point six percent year-over-year, up from six point three in September, following a September month-over-month that shocked at one point three percent. Even at consensus, this would be the highest annual PPI since November 2022, compressing any residual hope of a Fed pause.
-
-2. **NY Fed President Williams speaks tonight -- and his remarks carry decisive weight.** Williams is a permanent FOMC voter and the Committee's vice chair. He speaks two days after the hot CPI, making this the first scheduled opportunity for a core policymaker to either ratify or push back on the fifty-basis-point scenario that Waller opened. CFOs need to listen.
-
-3. **Fifth Third's post-Comerica integration is producing a new rate-sensitivity signal.** Rising long-end yields drove a one point six billion dollar reduction in Fifth Third's accumulated other comprehensive income in Q3, a direct consequence of combining a larger securities portfolio at a moment of yield volatility. This is a live and underappreciated integration risk that is not fully priced into super-regional comps.
-
-4. **Roughly half of financial services firms cannot consistently demonstrate ROI on agentic AI**, according to a November five report from Paris. Only five percent have institutionalized agentic AI at enterprise scale. This is the most credible current data point on the gap between vendor marketing and actual bank finance deployments.
-
-5. **Basel III Endgame: still not finalized.** As of September thirty, no final rule has appeared in the Federal Register. Finalization is targeted for Q4 2026, but the clock is tight, and finance teams at Category I through III banks should continue treating this as a proposal in flux.
-
----
-
-### Key Themes
-
-**Theme 1 (New): The PPI-to-PCE pipeline and what it means for bank CFO December assumptions.** October PPI data, releasing this morning, feeds directly into the PCE price index -- the Fed's preferred inflation gauge -- which arrives November twenty-fifth. That PCE read is the last major data point before the December ninth decision. If PPI comes in at or above consensus, the PCE pipeline becomes hotter, reinforcing the case for a faster move. CFOs who are still planning against a single twenty-five-basis-point December hike are running a scenario that the data is steadily dismantling.
-
-**Theme 2 (Evolving): The long-end yield shock is now a balance-sheet event, not just a planning assumption.** The ten-year Treasury crossed five point one two percent this morning, up more than thirteen basis points in a single session on Thursday. For bank treasurers and controllers, this is not an abstract rate-path question. It is a live AOCI compression event with direct CET1 capital implications, as Fifth Third's Q3 experience demonstrates. The finance function owns the measurement, the disclosure, and the hedging strategy.
-
-**Theme 3 (New): The Williams speech tonight resets the fifty-basis-point probability curve.** Markets have been trading the fifty-basis-point risk as a thirteen percent tail since Waller's comments. Williams, as vice chair and permanent voter, has not yet spoken post-CPI. His framing tonight -- whether he treats fifty as theoretical or plausible -- will either compress or widen that tail going into the weekend. Scenario planning for December must now explicitly model both lanes.
-
----
-
-### Banking Finance-Function
-
-**NIM and Deposit Dynamics:** The re-emerging rate-hike cycle is reintroducing an asymmetry CFOs thought they had escaped. Asset-sensitive banks with meaningful variable-rate loan portfolios stand to benefit: Atlantic Union's CFO quantified the relationship at approximately three basis points of NIM expansion per twenty-five-basis-point hike in a quarter. But the benefit is offset by deposit repricing lag and by mix shift pressure as customers continue moving into higher-yielding products. Super-regionals must now separately model the asset-sensitivity benefit against the AOCI and funding-cost drag.
-
-**Capital and AOCI:** The long-end yield spike is creating a widening gap between book capital and tangible common equity as securities portfolios reprice lower. When longer-term rates rise, the bonds a bank holds lose value on paper, and higher rates reduced Fifth Third's accumulated other comprehensive income by one point six billion dollars in the third quarter. With the ten-year now above five percent and threatening to move further, Q4 marks will be worse for any bank carrying a sizable held-to-maturity or available-for-sale portfolio. CFOs need to stress-test their AOCI buffer against a fifty-basis-point December scenario today.
-
-**Super-Regional Cohort Update:** Morningstar rates Fifth Third as on track to integrate Comerica, raising its fair value estimate to fifty-seven dollars from fifty-six. Fifth Third now operates approximately one thousand four hundred twenty-nine banking centers and two thousand five hundred forty-nine ATMs following its Comerica acquisition, and raised its quarterly dividend to forty-two cents from forty cents in September 2026. The integration is a live finance-function event: two general ledgers, two planning cycles, two sets of regulatory reporting obligations converging simultaneously against a rising-rate backdrop.
-
-UBS Group cut its price target on PNC Financial Services Group from two hundred eighty-six dollars to two hundred seventy-eight dollars while maintaining a buy rating, in a report on November second. KeyCorp declared its Q4 2026 preferred dividends payable December fifteenth, confirming capital distribution stability even as the rate environment tightens.
-
----
-
-### Regulatory Radar
-
-**Basel III Endgame:** As of September thirty, 2026, no final rule has appeared in the Federal Register. Compliance and finance teams at covered banks should treat the endgame as a proposal whose scope, calibration, and dates can still change, and track it through the consultation and final-rule stages rather than planning against the 2023 text. Based on the agencies' own estimates, CET1 requirements would fall by roughly five point two percent for regional banks in Category III and IV, largely through elimination of certain deductions. Category III and IV banks can choose whether to adopt the external ratings-based approach or continue under a revised standardized approach, giving mid-sized regional banks more flexibility than the largest GSIBs. The practical implication for finance transformation: capital planning models must maintain dual-scenario capability until the final rule actually lands.
-
-**Federal Reserve AI Governance (SR 26-2):** US Federal SR 26-2, effective April 2026, extends SR 11-7 model risk management requirements explicitly to AI and ML systems in banking, requiring model inventory and classification, independent validation, performance monitoring, documentation, and board-level governance for all material banking AI systems. This is the exam-ready obligation that converts every agentic finance deployment into a model risk management event. Any bank piloting AI in regulatory reporting, stress testing, or treasury has a governance gap to close before the next exam cycle.
-
----
-
-### AI in Finance
-
-**The ROI Reality Check:** Roughly half of financial services firms cannot consistently demonstrate a return on their agentic AI initiatives and lack clear frameworks for assessing whether those initiatives deliver sufficient value to justify continued investment. Only about five percent of financial institutions surveyed have institutionalized the capabilities required to operate agentic AI at enterprise scale. For finance transformation consultants, this is the single most important data point in the room: the gap between vendor promise and enterprise reality remains enormous, and clients who have not yet built governance frameworks, model inventories, and clean data foundations are not close to that five percent.
-
-**Where Real Deployments Are Happening:** In one documented deployment, a finance insight agent automated more than ninety percent of business intelligence work in nine months, compressing a transformation that had previously taken three years. As much as eighty percent of FP&A work is still spent extracting and packaging data and performing simple calculations, which is precisely why FP&A is the highest-ROI entry point. Organizations report thirty to fifty percent faster planning cycles and a structural shift from annual budgeting to continuous rolling forecasts within twelve months of deployment, with AP/AR automation delivering the fastest payback at thirty to sixty days.
-
-**Vendor Moves:** OneStream recently announced the general availability of its Finance Agentic Layer, allowing CFO offices to deploy AI agents that interact directly with financial data models. This is a real product release, not a roadmap item, and positions OneStream directly against Oracle EPM and Workday Adaptive for the agentic FP&A budget at banks.
-
-**CFO Agenda Connection:** CFOs deploying AI across three or more finance functions achieve close cycles seven days faster and reduce compliance costs forty to sixty percent, per Gartner 2026. For bank CFOs facing rising workloads in regulatory reporting and stress testing against flat or shrinking headcount, that compliance cost reduction is the investment thesis, not the FP&A efficiency story.
-
-**Buying Pattern Signal:** Firms are converging on a hybrid sourcing model that balances building capabilities in-house for differentiation, buying packaged agentic solutions to accelerate deployment at scale, and working with partners for ecosystem depth. Banks are increasingly not choosing between build and buy -- they are doing both, which means the finance technology budget is bifurcating between platform spend (OneStream, Workday, Oracle, SAP) and point-solution spend on agentic workflow tools.
-
----
-
-### CFO Agenda, FP&A, and Transformation Signals
-
-**The AOCI Disclosure Urgency:** With the ten-year at five point one two and PPI dropping this morning, controllers at every bank with a sizable securities portfolio face an immediate Q4 disclosure planning question. The finance function must quantify the impact, assess the hedging posture, and prepare board-level communication before year-end. This is a near-term workload spike that is not in most transformation roadmaps.
-
-**Integration Finance at Fifth Third:** The Comerica integration is the live case study for finance transformation demand creation. Merging two planning cycles, two chart-of-accounts structures, and two regulatory reporting platforms against a rising-rate backdrop while managing a significant AOCI hit is exactly the kind of cost-versus-workload squeeze that drives outsized investment in EPM consolidation, close automation, and regulatory reporting platforms. The consultants in this space should be in those conversations now.
-
-**November Twenty-Fifth PCE as the CFO's True Decision Point:** The October PCE, releasing November twenty-fifth, is the last major data input before December ninth. If today's PPI feeds through at or above consensus, the PCE pipeline gets hotter. CFOs who have not yet built the fifty-basis-point December scenario into their Q4 and 2027 planning models are behind the data.
-
----
-
-### Contrarian Insight
-
-The consensus framing treats the fifty-basis-point December scenario as a tail risk to be monitored. But look at it from the Fed's communication posture: Governor Waller explicitly said fifty should be "considered," Chicago Fed's Goolsbee called the inflation data "borderline disturbing," and Cleveland Fed's Hammack dissented in favor of moving faster at the last meeting. Williams speaks tonight. If he does not explicitly close the door on fifty, markets will move the probability from thirteen percent toward twenty or above over the weekend. Bank CFOs running scenario planning only against twenty-five basis points are not planning -- they are hoping.
-
----
-
-### Client Conversation Hooks
-
-1. **"Your Q4 AOCI stress test: have you sized the fifty-basis-point scenario?"** The ten-year is at five point one two and climbing. What does a further thirty-basis-point move do to your held-to-maturity and AFS portfolio, and does your capital ratio stay above your internal trigger?
-
-2. **"The five percent problem in agentic AI: where does your bank land?"** Only one in twenty financial institutions has institutionalized agentic AI at enterprise scale. Before your next AI investment decision, can you demonstrate ROI on the pilots you already have running?
-
-3. **"The Basel Endgame is still a proposal -- but it is redesigning your capital planning model today."** Category III and IV banks have optionality on the ratings-based approach that the largest GSIBs do not. Are you modeling both paths, or are you waiting for finalization to run the analysis?]]></description>
-      <itunes:summary>I now have comprehensive fresh data across all required domains. Let me compile both outputs with what is genuinely new for November 13, 2026.
-
----
-
-## Finance Pulse | Friday, November 13, 2026
-
-**Bottom line: Today&#x27;s October PPI release, arriving with a consensus forecast of six point six percent year-over-year and sitting squarely on the Fed&#x27;s desk before December ninth, is the week&#x27;s closing data punch; New York Fed President Williams speaks this evening as the first permanent FOMC voter to address markets after the hot CPI, and what he says about the fifty-basis-point door will define the weekend rate narrative -- meanwhile the super-regional cohort is absorbing a new and underappreciated balance-sheet shock as rising long-end yields drove a one point six billion dollar AOCI hit at Fifth Third alone, a harbinger of the Q4 mark-to-market pressure CFOs across the cohort are quietly modeling right now.**
-
----
-
-### Top Takeaways
-
-1. **Today&#x27;s October PPI is the week&#x27;s last inflation data point before the December ninth Fed decision.** Consensus expects headline producer prices at six point six percent year-over-year, up from six point three in September, following a September month-over-month that shocked at one point three percent. Even at consensus, this would be the highest annual PPI since November 2022, compressing any residual hope of a Fed pause.
-
-2. **NY Fed President Williams speaks tonight -- and his remarks carry decisive weight.** Williams is a permanent FOMC voter and the Committee&#x27;s vice chair. He speaks two days after the hot CPI, making this the first scheduled opportunity for a core policymaker to either ratify or push back on the fifty-basis-point scenario that Waller opened. CFOs need to listen.
-
-3. **Fifth Third&#x27;s post-Comerica integration is producing a new rate-sensitivity signal.** Rising long-end yields drove a one point six billion dollar reduction in Fifth Third&#x27;s accumulated other comprehensive income in Q3, a direct consequence of combining a larger securities portfolio at a moment of yield volatility. This is a live and underappreciated integration risk that is not fully priced into super-regional comps.
-
-4. **Roughly half of financial services firms cannot consistently demonstrate ROI on agentic AI**, according to a November five report from Paris. Only five percent have institutionalized agentic AI at enterprise scale. This is the most credible current data point on the gap between vendor marketing and actual bank finance deployments.
-
-5. **Basel III Endgame: still not finalized.** As of September thirty, no final rule has appeared in the Federal Register. Finalization is targeted for Q4 2026, but the clock is tight, and finance teams at Category I through III banks should continue treating this as a proposal in flux.
-
----
-
-### Key Themes
-
-**Theme 1 (New): The PPI-to-PCE pipeline and what it means for bank CFO December assumptions.** October PPI data, releasing this morning, feeds directly into the PCE price index -- the Fed&#x27;s preferred inflation gauge -- which arrives November twenty-fifth. That PCE read is the last major data point before the December ninth decision. If PPI comes in at or above consensus, the PCE pipeline becomes hotter, reinforcing the case for a faster move. CFOs who are still planning against a single twenty-five-basis-point December hike are running a scenario that the data is steadily dismantling.
-
-**Theme 2 (Evolving): The long-end yield shock is now a balance-sheet event, not just a planning assumption.** The ten-year Treasury crossed five point one two percent this morning, up more than thirteen basis points in a single session on Thursday. For bank treasurers and controllers, this is not an abstract rate-path question. It is a live AOCI compression event with direct CET1 capital implications, as Fifth Third&#x27;s Q3 experience demonstrates. The finance function owns the measurement, the disclosure, and the hedging strategy.
-
-**Theme 3 (New): The Williams speech tonight resets the fifty-basis-point probability curve.** Markets have been trading the fifty-basis-point risk as a thirteen percent tail since Waller&#x27;s comments. Williams, as vice chair and permanent voter, has not yet spoken post-CPI. His framing tonight -- whether he treats fifty as theoretical or plausible -- will either compress or widen that tail going into the weekend. Scenario planning for December must now explicitly model both lanes.
-
----
-
-### Banking Finance-Function
-
-**NIM and Deposit Dynamics:** The re-emerging rate-hike cycle is reintroducing an asymmetry CFOs thought they had escaped. Asset-sensitive banks with meaningful variable-rate loan portfolios stand to benefit: Atlantic Union&#x27;s CFO quantified the relationship at approximately three basis points of NIM expansion per twenty-five-basis-point hike in a quarter. But the benefit is offset by deposit repricing lag and by mix shift pressure as customers continue moving into higher-yielding products. Super-regionals must now separately model the asset-sensitivity benefit against the AOCI and funding-cost drag.
-
-**Capital and AOCI:** The long-end yield spike is creating a widening gap between book capital and tangible common equity as securities portfolios reprice lower. When longer-term rates rise, the bonds a bank holds lose value on paper, and higher rates reduced Fifth Third&#x27;s accumulated other comprehensive income by one point six billion dollars in the third quarter. With the ten-year now above five percent and threatening to move further, Q4 marks will be worse for any bank carrying a sizable held-to-maturity or available-for-sale portfolio. CFOs need to stress-test their AOCI buffer against a fifty-basis-point December scenario today.
-
-**Super-Regional Cohort Update:** Morningstar rates Fifth Third as on track to integrate Comerica, raising its fair value estimate to fifty-seven dollars from fifty-six. Fifth Third now operates approximately one thousand four hundred twenty-nine banking centers and two thousand five hundred forty-nine ATMs following its Comerica acquisition, and raised its quarterly dividend to forty-two cents from forty cents in September 2026. The integration is a live finance-function event: two general ledgers, two planning cycles, two sets of regulatory reporting obligations converging simultaneously against a rising-rate backdrop.
-
-UBS Group cut its price target on PNC Financial Services Group from two hundred eighty-six dollars to two hundred seventy-eight dollars while maintaining a buy rating, in a report on November second. KeyCorp declared its Q4 2026 preferred dividends payable December fifteenth, confirming capital distribution stability even as the rate environment tightens.
-
----
-
-### Regulatory Radar
-
-**Basel III Endgame:** As of September thirty, 2026, no final rule has appeared in the Federal Register. Compliance and finance teams at covered banks should treat the endgame as a proposal whose scope, calibration, and dates can still change, and track it through the consultation and final-rule stages rather than planning against the 2023 text. Based on the agencies&#x27; own estimates, CET1 requirements would fall by roughly five point two percent for regional banks in Category III and IV, largely through elimination of certain deductions. Category III and IV banks can choose whether to adopt the external ratings-based approach or continue under a revised standardized approach, giving mid-sized regional banks more flexibility than the largest GSIBs. The practical implication for finance transformation: capital planning models must maintain dual-scenario capability until the final rule actually lands.
-
-**Federal Reserve AI Governance (SR 26-2):** US Federal SR 26-2, effective April 2026, extends SR 11-7 model risk management requirements explicitly to AI and ML systems in banking, requiring model inventory and classification, independent validation, performance monitoring, documentation, and board-level governance for all material banking AI systems. This is the exam-ready obligation that converts every agentic finance deployment into a model risk management event. Any bank piloting AI in regulatory reporting, stress testing, or treasury has a governance gap to close before the next exam cycle.
-
----
-
-### AI in Finance
-
-**The ROI Reality Check:** Roughly half of financial services firms cannot consistently demonstrate a return on their agentic AI initiatives and lack clear frameworks for assessing whether those initiatives deliver sufficient value to justify continued investment. Only about five percent of financial institutions surveyed have institutionalized the capabilities required to operate agentic AI at enterprise scale. For finance transformation consultants, this is the single most important data point in the room: the gap between vendor promise and enterprise reality remains enormous, and clients who have not yet built governance frameworks, model inventories, and clean data foundations are not close to that five percent.
-
-**Where Real Deployments Are Happening:** In one documented deployment, a finance insight agent automated more than ninety percent of business intelligence work in nine months, compressing a transformation that had previously taken three years. As much as eighty percent of FP&amp;A work is still spent extracting and packaging data and performing simple calculations, which is precisely why FP&amp;A is the highest-ROI entry point. Organizations report thirty to fifty percent faster planning cycles and a structural shift from annual budgeting to continuous rolling forecasts within twelve months of deployment, with AP/AR automation delivering the fastest payback at thirty to sixty days.
-
-**Vendor Moves:** OneStream recently announced the general availability of its Finance Agentic Layer, allowing CFO offices to deploy AI agents that interact directly with financial data models. This is a real product release, not a roadmap item, and positions OneStream directly against Oracle EPM and Workday Adaptive for the agentic FP&amp;A budget at banks.
-
-**CFO Agenda Connection:** CFOs deploying AI across three or more finance functions achieve close cycles seven days faster and reduce compliance costs forty to sixty percent, per Gartner 2026. For bank CFOs facing rising workloads in regulatory reporting and stress testing against flat or shrinking headcount, that compliance cost reduction is the investment thesis, not the FP&amp;A efficiency story.
-
-**Buying Pattern Signal:** Firms are converging on a hybrid sourcing model that balances building capabilities in-house for differentiation, buying packaged agentic solutions to accelerate deployment at scale, and working with partners for ecosystem depth. Banks are increasingly not choosing between build and buy -- they are doing both, which means the finance technology budget is bifurcating between platform spend (OneStream, Workday, Oracle, SAP) and point-solution spend on agentic workflow tools.
-
----
-
-### CFO Agenda, FP&amp;A, and Transformation Signals
-
-**The AOCI Disclosure Urgency:** With the ten-year at five point one two and PPI dropping this morning, controllers at every bank with a sizable securities portfolio face an immediate Q4 disclosure planning question. The finance function must quantify the impact, assess the hedging posture, and prepare board-level communication before year-end. This is a near-term workload spike that is not in most transformation roadmaps.
-
-**Integration Finance at Fifth Third:** The Comerica integration is the live case study for finance transformation demand creation. Merging two planning cycles, two chart-of-accounts structures, and two regulatory reporting platforms against a rising-rate backdrop while managing a significant AOCI hit is exactly the kind of cost-versus-workload squeeze that drives outsized investment in EPM consolidation, close automation, and regulatory reporting platforms. The consultants in this space should be in those conversations now.
-
-**November Twenty-Fifth PCE as the CFO&#x27;s True Decision Point:** The October PCE, releasing November twenty-fifth, is the last major data input before December ninth. If today&#x27;s PPI feeds through at or above consensus, the PCE pipeline gets hotter. CFOs who have not yet built the fifty-basis-point December scenario into their Q4 and 2027 planning models are behind the data.
-
----
-
-### Contrarian Insight
-
-The consensus framing treats the fifty-basis-point December scenario as a tail risk to be monitored. But look at it from the Fed&#x27;s communication posture: Governor Waller explicitly said fifty should be &quot;considered,&quot; Chicago Fed&#x27;s Goolsbee called the inflation data &quot;borderline disturbing,&quot; and Cleveland Fed&#x27;s Hammack dissented in favor of moving faster at the last meeting. Williams speaks tonight. If he does not explicitly close the door on fifty, markets will move the probability from thirteen percent toward twenty or above over the weekend. Bank CFOs running scenario planning only against twenty-five basis points are not planning -- they are hoping.
-
----
-
-### Client Conversation Hooks
-
-1. **&quot;Your Q4 AOCI stress test: have you sized the fifty-basis-point scenario?&quot;** The ten-year is at five point one two and climbing. What does a further thirty-basis-point move do to your held-to-maturity and AFS portfolio, and does your capital ratio stay above your internal trigger?
-
-2. **&quot;The five percent problem in agentic AI: where does your bank land?&quot;** Only one in twenty financial institutions has institutionalized agentic AI at enterprise scale. Before your next AI investment decision, can you demonstrate ROI on the pilots you already have running?
-
-3. **&quot;The Basel Endgame is still a proposal -- but it is redesigning your capital planning model today.&quot;** Category III and IV banks have optionality on the ratings-based approach that the largest GSIBs do not. Are you modeling both paths, or are you waiting for finalization to run the analysis?</itunes:summary>
-      <pubDate>Fri, 13 Nov 2026 04:46:22 -0500</pubDate>
-      <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-11-13.mp3" length="6579116" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-13.mp3</guid>
-      <itunes:duration>6:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

@@ -15,7 +15,207 @@
       <itunes:email>shawn.mascia@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://shawnmascia.github.io/Finance-Pulse/cover.jpg"/>
-    <lastBuildDate>Wed, 30 Dec 2026 09:49:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:50:39 +0000</lastBuildDate>
+    <item>
+      <title>Finance Pulse - Dec 31, 2026</title>
+      <description><![CDATA[I now have rich, fresh material that is genuinely new relative to all prior episode recaps. Let me build both outputs carefully.
+
+**What is genuinely new for December 31, 2026 (not in prior recaps):**
+1. The 10-year just surged to 5.139% on December 31 specifically on a New York Times report about potential White House strikes on Iran -- this geopolitical driver of yields is distinct from prior rate-path framing
+2. The 10-year is set to close the year above 5% for the first time since 2001, a historic year-end anchor
+3. FOMC minutes from December 30 confirmed hike expectations, and the 2-year moved to 4.814% on December 31 -- the specific intraday picture on New Year's Eve
+4. The ECB stress test finding that only one quarter of banks included the Iran war/Hormuz closure in their scenarios is brand-new and actionable for scenario planning
+5. The Deloitte finding (41% of CFOs have no formal AI ROI framework; half cannot identify measurable outcomes) is fresh and distinct from AI governance gap framing used before
+6. The DFAST 2026 Stress Capital Buffer freeze (unchanged until October 1, 2027) is a specific, actionable regulatory signal not covered
+7. The Dallas Fed framing of the Iran War as the largest geopolitical oil supply disruption in history
+8. Agentic AI governance: the December 31 Global Banking and Finance piece on "who has authority to act" being the central control question -- timed perfectly for year-end
+9. BCG data: AI spending set to double as a share of revenue, with 94% planning to continue investing despite uncertain short-term returns
+10. Regions Bank's 4Q26 NIM guidance of approximately 3.70% with terminal rising rate beta of mid/high 30s percent -- concrete deposit beta data
+
+---
+
+## Finance Pulse | Thursday, December 31, 2026
+
+**Bottom line: The 10-year Treasury closes 2026 above five percent for the first time since 2001, jolted on New Year's Eve by a report of imminent White House strikes on Iran, confirming that geopolitical risk is now a permanent yield driver -- not a transient event. Banks entering 2027 must simultaneously plan around a June quarter-point hike, absorb a finalized Basel III Endgame rule, govern agentic AI without a clear ROI framework, and answer a stress-testing question the ECB has just made unavoidable: does your scenario set actually include the Iran war?**
+
+---
+
+### Top Takeaways
+
+1. The 10-year Treasury yield surged to 5.139% on December 31 -- its first calendar-year close above five percent since 2001 -- driven by a New York Times report that the White House is seriously weighing fresh strikes on Iran, sending oil sharply higher and the 30-year to 5.555%.
+2. DFAST 2026 froze Stress Capital Buffers unchanged until October 1, 2027, in a deliberate transition pause ahead of full Basel III Endgame implementation, reducing near-term capital pressure but creating 2027 planning uncertainty around what comes next.
+3. Deloitte's Autumn 2026 European CFO Survey found that 41% of finance leaders have no formal framework to assess AI's value, and half cannot identify a measurable outcome from AI in finance -- making governance and ROI proof the defining CFO AI priority entering 2027.
+
+---
+
+### Three Key Themes
+
+**Theme 1: Geopolitical risk is now a structural yield driver, not an event premium** *(New)*
+The Iran conflict, which the Dallas Fed calls the largest geopolitical oil supply disruption in history, has become the primary marginal mover of long-end Treasury yields. Today's intraday surge is not noise -- it is the year-end confirmation that war-risk is baked into every CFO's planning horizon through 2027.
+
+**Theme 2: Stress scenario inadequacy is now a supervisory finding, not a theoretical concern** *(New)*
+The ECB's August 2026 stress test report found that only one quarter of participating banks included the Iran war and Strait of Hormuz closure in their scenarios, and that most banks simply reused generic macro or tariff-driven narratives. That is a direct challenge to FP&A and treasury teams building 2027 planning books.
+
+**Theme 3: The AI governance gap is quantified and embarrassing** *(Evolving)*
+Prior episodes flagged the governance gap qualitatively. Today it has a number: 41% of CFOs have no formal AI valuation framework, and 50% cannot measure outcomes. The question entering 2027 is not whether to invest -- BCG's AI Radar 2026 found 94% of organizations plan to continue investing -- but whether finance can produce the proof of value that boards and regulators are starting to require.
+
+---
+
+### Banking Finance-Function Metrics
+
+**NIM and deposit costs -- the 2027 repricing math:** Regions Financial's fourth-quarter 2026 guidance targets NIM of approximately 3.70%, with interest-bearing deposit costs that climbed only one basis point quarter-over-quarter, and a terminal rising rate beta guided to the mid/high thirties percent range. That deposit cost discipline -- maintaining industry-leading costs of 82 basis points year-to-date -- is the template the super-regional cohort is benchmarking against entering a year where futures markets price the fed funds rate reaching approximately 4.5% by March and peaking near 4.8% in late 2027. The NIM math for a CFO is straightforward and uncomfortable: loan yields will reprice upward at the asset margin, but funding costs for banks that did not lock in fixed-rate CD books will follow the same path. Banks with a higher share of floating-rate loan books and disciplined non-interest-bearing deposit retention are structurally better positioned.
+
+**Year-end repo rates:** Year-end repo rates for the December 31 to January 2 period are expected to reach approximately 4.34%, slightly above the Fed's target band of 4.00 to 4.25%, consistent with typical year-end balance sheet compression pressures but not a stress signal.
+
+---
+
+### Regulatory Radar
+
+**Basel III Endgame -- finalized December 10:** The banking agencies issued the final rule on December 10, 2026, completing the multi-year rewrite of the capital framework. The key structural change: the expanded risk-based approach replaces the existing standardized and advanced approach methodologies for Risk-Weighted Assets at Category I and Category II institutions. Finance transformation demand driver: banks now have a fixed implementation timeline, which converts Basel preparation from a planning exercise to a capital modeling, data, and reporting build-out with real deadlines.
+
+**DFAST 2026 -- Stress Capital Buffer frozen:** In a major departure, the Fed announced that Stress Capital Buffers will not be adjusted based on the 2026 stress test, with each bank's current SCB remaining unchanged until October 1, 2027. The pause is intended to give the Fed time to reform the stress-testing methodology ahead of full Basel alignment. For CFOs: capital buffers are stable in the near term, but the 2027 stress test will be the first under the finalized Basel framework -- meaning model and data infrastructure investment must begin now.
+
+**Scenario adequacy -- the ECB finding's U.S. implications:** The ECB's stress test found that only one quarter of participating banks explicitly included the Iran war and Hormuz closure in their scenarios, and that the ECB identified fault in the way banks modeled geopolitical events' impact on liquidity metrics. U.S. regulators have not issued a comparable formal finding, but the direction is clear: geopolitical scenario coverage will be a supervisory expectation, not a best practice.
+
+---
+
+### AI in Finance
+
+**The governance crisis is now numerically documented:** Deloitte's Autumn 2026 European CFO Survey found that 41% of finance leaders have no formal framework to assess AI's value, and 50% cannot identify a measurable outcome from AI in their finance function. BCG's AI Radar 2026 found simultaneously that 94% of organizations plan to continue AI investment and that spending is set to double as a share of revenue. The juxtaposition is the central tension: banks are spending more on AI while knowing less about what it delivers.
+
+**The agentic authority question -- today's specific development:** A December 31 piece in Global Banking and Finance framed the hardest question in agentic AI as "who has authority to act," identifying permission design and accountability as the central controls as institutions experiment with autonomous, multi-step agents. The Dubai Financial Services Authority this month described bounded agentic tools supporting regulatory-rule navigation, screening, and structured risk assessment -- emphasizing that agents draw on controlled sources and are designed to augment rather than replace professional judgment. That regulator-drawn distinction between research-assistant agents and customer-facing autonomous agents is the governance line banks need to hold in their 2027 AI deployment roadmaps.
+
+**What banks are actually buying:** BCG's data points to production-ready agentic AI in three finance workflows: cash application (specialized vendors report touchless automation rates above 90%), reconciliation (auto-matching engines handling the bulk of workload), and variance analysis -- though BCG explicitly cautions that "the AI said so" is not an acceptable basis when a CFO presents variance analysis to a board. The OCC's supervisory framework for examining banks' use of agentic AI is active, per the November 2026 recap of regulatory developments. Datarails launched FinanceOS in March 2026 as a governed foundation connecting financial data, workflows, and AI across the Office of the CFO -- the most recent named vendor move in the mid-market FP&A space.
+
+**Buying pattern signal:** The Deloitte ROI gap, combined with BCG's finding that organizations are doubling spending anyway, signals that the next wave of finance technology purchases at banks will be driven less by use-case pilots and more by governance infrastructure: audit trails, explainability layers, and measurement frameworks. Vendors who can sell proven ROI documentation alongside the AI capability will win the 2027 budget cycle.
+
+---
+
+### CFO Agenda, FP&A, and Transformation Signals
+
+**The year-end planning assumption set entering 2027 is unusually wide.** A CFO building the 2027 operating plan must hold simultaneously: a base case of two additional Fed hikes (futures pricing a March lift to 4.5%), a geopolitical tail scenario where Iran escalation drives oil above prior peaks and core PCE reaccelerates, a Basel Endgame implementation timeline that is now legally fixed, a DFAST framework in transition, and an AI spend line that is growing faster than the organization can measure.
+
+**Scenario planning is the finance transformation forcing function that is underinvested.** The ECB finding -- that most banks reused generic macro or tariff-driven scenarios from prior years -- translates directly to a finance capability gap: the scenario generation, data linkage, and model refresh infrastructure to run geopolitical shock scenarios on demand does not exist at most banks. That is a solvable technology and operating model problem, and it is the conversation a transformation consultant should be having with every planning and treasury team in January.
+
+**The governance-first AI buying pattern.** Banks that want to avoid the Deloitte finding in their own 2027 audit need to instrument their AI deployments before they scale them, not after. That means buying or building measurement frameworks, audit-trail tooling, and board-level reporting on AI ROI as line items in the 2027 finance transformation budget -- not as afterthoughts to the model itself.
+
+---
+
+### Contrarian Insight
+
+The conventional framing entering 2027 is that higher-for-longer rates are good for bank NIM. But the Iran-driven yield surge tells a more complicated story: if long-end yields are rising because geopolitical risk is inflating oil and therefore inflation expectations -- not because of genuine economic strength -- then banks are facing a scenario where funding costs continue to reprice upward, credit quality in energy-sensitive sectors deteriorates, and loan demand softens. That is not a NIM expansion story. It is a margin squeeze story wearing a high-rate costume. The CFO who plans the 2027 budget assuming rate-driven NIM tailwinds without stress-testing the Iran-escalation scenario has already made the same mistake the ECB found in three-quarters of European banks.
+
+---
+
+### Three Client Conversation Hooks
+
+1. **"Your 2027 plan has a scenario gap."** The ECB found three-quarters of European banks never modeled the Iran war in their stress scenarios. What does your planning book assume about oil, inflation, and credit if the conflict escalates before March? Can your FP&A platform generate that scenario on demand, or does it require a manual rebuild?
+
+2. **"You're doubling your AI spend but half your CFO peers can't measure what it delivers. What's your governance answer?"** Deloitte's finding gives you an opening: before the next AI vendor conversation, establish the measurement framework. What outcome metric will you report to the board in twelve months to justify this year's investment?
+
+3. **"The Basel Endgame final rule means your capital modeling timeline is now fixed, not conditional. Is your data infrastructure ready for the expanded risk-based approach?"** The December 10 final rule converts Basel preparation from a regulatory watch item to a build-out with a hard deadline. The institutions that start the data and model work in Q1 2027 will have a twelve-month head start on the ones waiting for further guidance.]]></description>
+      <itunes:summary>I now have rich, fresh material that is genuinely new relative to all prior episode recaps. Let me build both outputs carefully.
+
+**What is genuinely new for December 31, 2026 (not in prior recaps):**
+1. The 10-year just surged to 5.139% on December 31 specifically on a New York Times report about potential White House strikes on Iran -- this geopolitical driver of yields is distinct from prior rate-path framing
+2. The 10-year is set to close the year above 5% for the first time since 2001, a historic year-end anchor
+3. FOMC minutes from December 30 confirmed hike expectations, and the 2-year moved to 4.814% on December 31 -- the specific intraday picture on New Year&#x27;s Eve
+4. The ECB stress test finding that only one quarter of banks included the Iran war/Hormuz closure in their scenarios is brand-new and actionable for scenario planning
+5. The Deloitte finding (41% of CFOs have no formal AI ROI framework; half cannot identify measurable outcomes) is fresh and distinct from AI governance gap framing used before
+6. The DFAST 2026 Stress Capital Buffer freeze (unchanged until October 1, 2027) is a specific, actionable regulatory signal not covered
+7. The Dallas Fed framing of the Iran War as the largest geopolitical oil supply disruption in history
+8. Agentic AI governance: the December 31 Global Banking and Finance piece on &quot;who has authority to act&quot; being the central control question -- timed perfectly for year-end
+9. BCG data: AI spending set to double as a share of revenue, with 94% planning to continue investing despite uncertain short-term returns
+10. Regions Bank&#x27;s 4Q26 NIM guidance of approximately 3.70% with terminal rising rate beta of mid/high 30s percent -- concrete deposit beta data
+
+---
+
+## Finance Pulse | Thursday, December 31, 2026
+
+**Bottom line: The 10-year Treasury closes 2026 above five percent for the first time since 2001, jolted on New Year&#x27;s Eve by a report of imminent White House strikes on Iran, confirming that geopolitical risk is now a permanent yield driver -- not a transient event. Banks entering 2027 must simultaneously plan around a June quarter-point hike, absorb a finalized Basel III Endgame rule, govern agentic AI without a clear ROI framework, and answer a stress-testing question the ECB has just made unavoidable: does your scenario set actually include the Iran war?**
+
+---
+
+### Top Takeaways
+
+1. The 10-year Treasury yield surged to 5.139% on December 31 -- its first calendar-year close above five percent since 2001 -- driven by a New York Times report that the White House is seriously weighing fresh strikes on Iran, sending oil sharply higher and the 30-year to 5.555%.
+2. DFAST 2026 froze Stress Capital Buffers unchanged until October 1, 2027, in a deliberate transition pause ahead of full Basel III Endgame implementation, reducing near-term capital pressure but creating 2027 planning uncertainty around what comes next.
+3. Deloitte&#x27;s Autumn 2026 European CFO Survey found that 41% of finance leaders have no formal framework to assess AI&#x27;s value, and half cannot identify a measurable outcome from AI in finance -- making governance and ROI proof the defining CFO AI priority entering 2027.
+
+---
+
+### Three Key Themes
+
+**Theme 1: Geopolitical risk is now a structural yield driver, not an event premium** *(New)*
+The Iran conflict, which the Dallas Fed calls the largest geopolitical oil supply disruption in history, has become the primary marginal mover of long-end Treasury yields. Today&#x27;s intraday surge is not noise -- it is the year-end confirmation that war-risk is baked into every CFO&#x27;s planning horizon through 2027.
+
+**Theme 2: Stress scenario inadequacy is now a supervisory finding, not a theoretical concern** *(New)*
+The ECB&#x27;s August 2026 stress test report found that only one quarter of participating banks included the Iran war and Strait of Hormuz closure in their scenarios, and that most banks simply reused generic macro or tariff-driven narratives. That is a direct challenge to FP&amp;A and treasury teams building 2027 planning books.
+
+**Theme 3: The AI governance gap is quantified and embarrassing** *(Evolving)*
+Prior episodes flagged the governance gap qualitatively. Today it has a number: 41% of CFOs have no formal AI valuation framework, and 50% cannot measure outcomes. The question entering 2027 is not whether to invest -- BCG&#x27;s AI Radar 2026 found 94% of organizations plan to continue investing -- but whether finance can produce the proof of value that boards and regulators are starting to require.
+
+---
+
+### Banking Finance-Function Metrics
+
+**NIM and deposit costs -- the 2027 repricing math:** Regions Financial&#x27;s fourth-quarter 2026 guidance targets NIM of approximately 3.70%, with interest-bearing deposit costs that climbed only one basis point quarter-over-quarter, and a terminal rising rate beta guided to the mid/high thirties percent range. That deposit cost discipline -- maintaining industry-leading costs of 82 basis points year-to-date -- is the template the super-regional cohort is benchmarking against entering a year where futures markets price the fed funds rate reaching approximately 4.5% by March and peaking near 4.8% in late 2027. The NIM math for a CFO is straightforward and uncomfortable: loan yields will reprice upward at the asset margin, but funding costs for banks that did not lock in fixed-rate CD books will follow the same path. Banks with a higher share of floating-rate loan books and disciplined non-interest-bearing deposit retention are structurally better positioned.
+
+**Year-end repo rates:** Year-end repo rates for the December 31 to January 2 period are expected to reach approximately 4.34%, slightly above the Fed&#x27;s target band of 4.00 to 4.25%, consistent with typical year-end balance sheet compression pressures but not a stress signal.
+
+---
+
+### Regulatory Radar
+
+**Basel III Endgame -- finalized December 10:** The banking agencies issued the final rule on December 10, 2026, completing the multi-year rewrite of the capital framework. The key structural change: the expanded risk-based approach replaces the existing standardized and advanced approach methodologies for Risk-Weighted Assets at Category I and Category II institutions. Finance transformation demand driver: banks now have a fixed implementation timeline, which converts Basel preparation from a planning exercise to a capital modeling, data, and reporting build-out with real deadlines.
+
+**DFAST 2026 -- Stress Capital Buffer frozen:** In a major departure, the Fed announced that Stress Capital Buffers will not be adjusted based on the 2026 stress test, with each bank&#x27;s current SCB remaining unchanged until October 1, 2027. The pause is intended to give the Fed time to reform the stress-testing methodology ahead of full Basel alignment. For CFOs: capital buffers are stable in the near term, but the 2027 stress test will be the first under the finalized Basel framework -- meaning model and data infrastructure investment must begin now.
+
+**Scenario adequacy -- the ECB finding&#x27;s U.S. implications:** The ECB&#x27;s stress test found that only one quarter of participating banks explicitly included the Iran war and Hormuz closure in their scenarios, and that the ECB identified fault in the way banks modeled geopolitical events&#x27; impact on liquidity metrics. U.S. regulators have not issued a comparable formal finding, but the direction is clear: geopolitical scenario coverage will be a supervisory expectation, not a best practice.
+
+---
+
+### AI in Finance
+
+**The governance crisis is now numerically documented:** Deloitte&#x27;s Autumn 2026 European CFO Survey found that 41% of finance leaders have no formal framework to assess AI&#x27;s value, and 50% cannot identify a measurable outcome from AI in their finance function. BCG&#x27;s AI Radar 2026 found simultaneously that 94% of organizations plan to continue AI investment and that spending is set to double as a share of revenue. The juxtaposition is the central tension: banks are spending more on AI while knowing less about what it delivers.
+
+**The agentic authority question -- today&#x27;s specific development:** A December 31 piece in Global Banking and Finance framed the hardest question in agentic AI as &quot;who has authority to act,&quot; identifying permission design and accountability as the central controls as institutions experiment with autonomous, multi-step agents. The Dubai Financial Services Authority this month described bounded agentic tools supporting regulatory-rule navigation, screening, and structured risk assessment -- emphasizing that agents draw on controlled sources and are designed to augment rather than replace professional judgment. That regulator-drawn distinction between research-assistant agents and customer-facing autonomous agents is the governance line banks need to hold in their 2027 AI deployment roadmaps.
+
+**What banks are actually buying:** BCG&#x27;s data points to production-ready agentic AI in three finance workflows: cash application (specialized vendors report touchless automation rates above 90%), reconciliation (auto-matching engines handling the bulk of workload), and variance analysis -- though BCG explicitly cautions that &quot;the AI said so&quot; is not an acceptable basis when a CFO presents variance analysis to a board. The OCC&#x27;s supervisory framework for examining banks&#x27; use of agentic AI is active, per the November 2026 recap of regulatory developments. Datarails launched FinanceOS in March 2026 as a governed foundation connecting financial data, workflows, and AI across the Office of the CFO -- the most recent named vendor move in the mid-market FP&amp;A space.
+
+**Buying pattern signal:** The Deloitte ROI gap, combined with BCG&#x27;s finding that organizations are doubling spending anyway, signals that the next wave of finance technology purchases at banks will be driven less by use-case pilots and more by governance infrastructure: audit trails, explainability layers, and measurement frameworks. Vendors who can sell proven ROI documentation alongside the AI capability will win the 2027 budget cycle.
+
+---
+
+### CFO Agenda, FP&amp;A, and Transformation Signals
+
+**The year-end planning assumption set entering 2027 is unusually wide.** A CFO building the 2027 operating plan must hold simultaneously: a base case of two additional Fed hikes (futures pricing a March lift to 4.5%), a geopolitical tail scenario where Iran escalation drives oil above prior peaks and core PCE reaccelerates, a Basel Endgame implementation timeline that is now legally fixed, a DFAST framework in transition, and an AI spend line that is growing faster than the organization can measure.
+
+**Scenario planning is the finance transformation forcing function that is underinvested.** The ECB finding -- that most banks reused generic macro or tariff-driven scenarios from prior years -- translates directly to a finance capability gap: the scenario generation, data linkage, and model refresh infrastructure to run geopolitical shock scenarios on demand does not exist at most banks. That is a solvable technology and operating model problem, and it is the conversation a transformation consultant should be having with every planning and treasury team in January.
+
+**The governance-first AI buying pattern.** Banks that want to avoid the Deloitte finding in their own 2027 audit need to instrument their AI deployments before they scale them, not after. That means buying or building measurement frameworks, audit-trail tooling, and board-level reporting on AI ROI as line items in the 2027 finance transformation budget -- not as afterthoughts to the model itself.
+
+---
+
+### Contrarian Insight
+
+The conventional framing entering 2027 is that higher-for-longer rates are good for bank NIM. But the Iran-driven yield surge tells a more complicated story: if long-end yields are rising because geopolitical risk is inflating oil and therefore inflation expectations -- not because of genuine economic strength -- then banks are facing a scenario where funding costs continue to reprice upward, credit quality in energy-sensitive sectors deteriorates, and loan demand softens. That is not a NIM expansion story. It is a margin squeeze story wearing a high-rate costume. The CFO who plans the 2027 budget assuming rate-driven NIM tailwinds without stress-testing the Iran-escalation scenario has already made the same mistake the ECB found in three-quarters of European banks.
+
+---
+
+### Three Client Conversation Hooks
+
+1. **&quot;Your 2027 plan has a scenario gap.&quot;** The ECB found three-quarters of European banks never modeled the Iran war in their stress scenarios. What does your planning book assume about oil, inflation, and credit if the conflict escalates before March? Can your FP&amp;A platform generate that scenario on demand, or does it require a manual rebuild?
+
+2. **&quot;You&#x27;re doubling your AI spend but half your CFO peers can&#x27;t measure what it delivers. What&#x27;s your governance answer?&quot;** Deloitte&#x27;s finding gives you an opening: before the next AI vendor conversation, establish the measurement framework. What outcome metric will you report to the board in twelve months to justify this year&#x27;s investment?
+
+3. **&quot;The Basel Endgame final rule means your capital modeling timeline is now fixed, not conditional. Is your data infrastructure ready for the expanded risk-based approach?&quot;** The December 10 final rule converts Basel preparation from a regulatory watch item to a build-out with a hard deadline. The institutions that start the data and model work in Q1 2027 will have a twelve-month head start on the ones waiting for further guidance.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 04:46:07 -0500</pubDate>
+      <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-12-31.mp3" length="12511916" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-31.mp3</guid>
+      <itunes:duration>13:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Finance Pulse - Dec 30, 2026</title>
       <description><![CDATA[I'll run simultaneous searches across all required domains to capture the freshest developments as of December 30, 2026.Good. Now let me search for the remaining critical domains: regulatory/Basel news, and AI-in-finance developments.I now have strong, fresh material across all required domains. Let me identify what is genuinely new for December 30, 2026, and carefully build both outputs.
@@ -5886,218 +6086,6 @@ The Basel III CET1 relief numbers -- four point eight percent for the largest ba
       <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-11-20.mp3" length="7405484" type="audio/mpeg"/>
       <guid isPermaLink="false">2026-11-20.mp3</guid>
       <itunes:duration>7:42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Finance Pulse - Nov 19, 2026</title>
-      <description><![CDATA[I now have strong, fresh, sourced material to build today's episode. The genuinely new developments for November 19 are:
-
-1. **Waller's 50bp ultimatum** (stated formally on CNBC November 18, breaking into full market attention today, November 19): a quarter-point hike in December requires a clear January signal; without it, 50bp is his preference. CME odds of 50bp rose from 3.1% to 7.3% overnight.
-2. **October FOMC minutes released November 18** (newly published, not covered before): nearly all participants endorsed further hikes; two officials open to more than 25bp in December; the October hold was a close call with dissents from Cook and Hammack.
-3. **BlackLine/OpenAI partnership** (announced November 17, breaking today): governed agentic AI for the Office of the CFO, a named vendor move not covered in prior episodes.
-4. **Vena 2026 FP&A Impact Report**: 70% of CFOs/boards have mandated AI use; 37% expect agents to run more than half of FP&A within 24 months; but 51% say ERP/CRM connectivity is moderate or limited.
-5. **Anaplan CFO-office agents** still not in GA as of November 2026, confirmed in fresh data.
-6. **KeyCorp/MMG investment** in multifamily real estate advisory — a commercial real estate franchise move with balance sheet implications.
-7. **Citizens private bank expansion** — a revenue-mix diversification play under rate pressure.
-8. **SR 26-2** (effective April 17, 2026): replaces SR 11-7, expanding model risk governance to generative AI, creating new CFO compliance workload.
-9. **M&T Bank Q4 guidance** at mid-3.60s NIM assuming one December hike — a fresh cohort planning anchor.
-10. **Futures markets** now price the fed funds rate at approximately 4.3% by February and 4.7% by late 2027, per Street Stats data as of market close November 18.
-
----
-
-## Finance Pulse | Thursday, November 19, 2026
-
-**Bottom line: The overnight combination of hawkish October FOMC minutes and Governor Waller's explicit 50bp ultimatum on CNBC has upgraded December ninth from a managed event to a genuine binary, forcing bank CFOs to price two materially different Q1 2027 planning scenarios simultaneously; and BlackLine's OpenAI partnership, confirmed today, marks the first time a major bank controllership platform has embedded frontier-model agentic AI with an explicit governance layer, shifting the AI-in-finance debate from feasibility to procurement.**
-
----
-
-### Top Takeaways
-
-1. The October FOMC minutes, released November 18, reveal a 10-to-2 vote for a hold, with both dissents favoring an immediate hike; nearly all participants saw further rate increases as likely, and two were open to more than 25 basis points in December.
-2. Governor Waller has issued a public ultimatum: either 25bp in December with an unambiguous January signal, or 50bp in December. CME FedWatch odds of a half-point move rose from 3.1% to 7.3% overnight.
-3. BlackLine and OpenAI announced a formal partnership on November 17 to bring frontier agentic AI into the controllership and financial close process, with an explicit governance layer, the first vendor move of this kind aimed directly at bank controllers.
-4. M&T Bank's Q4 guidance anchors the super-regional cohort's planning range: taxable-equivalent NII of one point eight three to one point eight five billion dollars and NIM in the mid-three-sixties, built on an assumption of one December hike.
-5. The Vena 2026 FP&A Impact Report confirms the demand signal for finance AI is real but integration-constrained: 51% of finance professionals say their FP&A tools have only moderate or limited connectivity to source systems.
-
----
-
-### Key Themes
-
-**Theme 1 (New): The 50bp tail risk has grown teeth.** Yesterday, 50bp was a footnote. Today it is a named scenario with a named advocate, a formal ultimatum framing, and a CME-priced probability that more than doubled overnight. This is not the same risk that appeared in prior episodes.
-
-**Theme 2 (Evolving): Basel III Endgame moves from comment to clock.** The OCC joined the FDIC in submitting rulemaking to OIRA on November 17, meaning both agencies are now in prepublication review simultaneously. The joint filing is new; the question for CFOs is now timing and capital redeployment math, not content.
-
-**Theme 3 (New): Agentic AI transitions from pilot to procurement in controllership.** The BlackLine/OpenAI partnership is not a roadmap item; it is a production integration with a governance console. This is the first time a tier-one close and reconciliation platform has shipped this combination. Banks that have been waiting for a trusted vendor to lead are now being handed a buying decision.
-
----
-
-### Banking Finance-Function Metrics
-
-The October FOMC minutes, released November 18, show the FOMC held rates steady at three point seven five to four percent in a ten-to-two vote; the two dissents came from Governors Lisa Cook and Beth Hammack, who favored an immediate twenty-five basis point hike. Nearly every policymaker agreed further rate hikes would likely be needed in the coming months, with two officials signaling a move larger than 25 basis points could be justified in December if inflation data disappoint.
-
-As of market close on November 18, futures markets are pricing the federal funds rate to rise to about four point three percent by February and reach roughly four point seven percent by late 2027. That two-scenario planning horizon, twenty-five basis points in December versus fifty, matters enormously for deposit repricing models. M&T Bank has guided Q4 taxable-equivalent NII to one point eight three to one point eight five billion dollars and NIM in the mid-three-sixty range, assuming one rate hike in December, though CFO Daryl Bible acknowledged higher rates make the bank's seventeen percent ROTCE target for 2027 more challenging.
-
-More than seventy percent of the components of core services in the Fed's preferred PCE measure were running above three percent from a year earlier as of September, and Governor Bowman has estimated October core PCE will rise to three point three percent year-over-year when published on November twenty-fifth. That print becomes the decisive input for December ninth.
-
----
-
-### Regulatory Radar
-
-The Office of the Comptroller of the Currency submitted for administrative review joint agency rulemaking to lower capital requirements for banks of all sizes, moving the proposal one step closer to finalization, as confirmed November 17, 2026. The OCC submitted the rulemaking to the Office of Management and Budget for review, while simultaneously the FDIC submitted its own rulemaking for review. Both agencies are now in OIRA review at the same time, a configuration not seen in prior episodes.
-
-Based on the agencies' own estimates, Common Equity Tier 1 capital requirements would fall by roughly four point eight percent for the largest global systemically important banks, around five point two percent for regional banks in Category III and IV, and about seven point eight percent for community banks. Category III and IV banks, which include most of the super-regional cohort, can choose whether to adopt the Expanded Risk-Based Approach or continue under a revised Standardized Approach, giving mid-sized regional banks more flexibility than the largest GSIBs.
-
-For finance transformation implications: capital relief at Category III and IV banks creates room to redeploy into balance-sheet optimization and potentially M&A, but the reporting rebuild for a new framework still requires finance-function investment regardless of direction.
-
-SR 26-2, effective April 17, 2026, replaced SR 11-7 as the governing standard for AI and machine learning model risk in banking, expanding coverage to generative AI systems used in decision support and operational workflows and creating new model inventory, validation, and documentation requirements for every CFO at a financial institution. This is the regulatory forcing function that makes every AI-in-finance pilot a compliance event.
-
----
-
-### AI in Finance
-
-**BlackLine/OpenAI: The governance breakthrough.** BlackLine, the Agentic Financial Operations Platform for the Office of the CFO, is bringing OpenAI frontier models to the BlackLine platform, shaping how agentic AI is applied across the Office of the CFO. BlackLine is integrating OpenAI frontier models into its platform to enable autonomous, audit-ready AI agents for complex accounting tasks. This allows finance teams to move from AI experimentation to daily reliance, using digital agents to handle high-volume work at scale while ensuring all AI activity is monitored, limited, and verified through BlackLine's Finance Control Console.
-
-For bank controllers specifically, the Finance Control Console addresses the SR 26-2 model governance requirement. This is the CFO-agenda connection: a bank that deploys BlackLine's agentic close can point its model risk team to a named governance layer. That changes the internal approval conversation.
-
-**Vendor landscape movement.** Anaplan announced its Agentic Enterprise on June 30, 2026, with CFO-office agents originally promised for October; as of November, it had not confirmed general availability. Workday introduced Adaptive Decision Intelligence in May 2026 for early adopters and extended Decision Intelligence to its HCM and Financials customers in October 2026. OneStream, by contrast, runs its SensibleAI Agents on the same unified data model as financial close and planning, so calculations come from deterministic financial logic rather than a probabilistic language model's estimate. The OneStream versus BlackLine/OpenAI versus Anaplan (delayed) dynamic is exactly the kind of vendor comparison a bank finance transformation team needs to map before Q1 2027 budget approvals.
-
-**Demand is real; integration is the gap.** In Vena's 2026 FP&A Impact Report, surveying 431 finance professionals, seventy percent said their CFO or board has mandated AI use in finance, and thirty-seven percent expect AI agents to fully operate more than half of their FP&A workflows within twenty-four months. Yet fifty-one percent say the connection between their FP&A tools and source systems, such as ERP, CRM, and HRIS, is moderate or limited. For banks, replace ERP with core banking system and the integration gap becomes the primary deployment barrier, not governance or strategy.
-
-**LLM benchmark note.** Claude Fable 5.2 ranks first on the Vals AI Finance Agent benchmark at sixty-nine point four seven percent, with Anthropic's model leading on deep reasoning and long-form analytical quality; Google's Gemini 4 Argon is currently priced at an introductory two dollars per million input tokens through November 30, 2026, rising to four dollars on December first. Bank finance teams building in-house finance agents need to factor that pricing shift into Q4 budget models.
-
----
-
-### CFO Agenda, FP&A, and Transformation Signals
-
-The 50bp tail risk introduced a new planning design requirement: bank CFOs cannot build a single Q1 2027 NII model and call it done. Governor Waller said the FOMC should consider raising its benchmark rate by 50 basis points at the December eighth to ninth meeting; a 25bp increase could be sufficient only if the Fed clearly signaled another hike in January; if policymakers are unwilling to provide that forward guidance, he believes 50bp in December is the answer. The planning implication: two structurally different funding cost trajectories require two maintained forecast versions, not a single base case with a sensitivity toggle.
-
-KeyCorp's investment in MMG is expected to strengthen its commercial real estate franchise by integrating investment-sales advisory and financing capabilities, allowing the bank to deepen client relationships and participate in a broader range of multifamily real estate transactions. For the finance function, a commercial real estate advisory bolt-on requires revenue recognition treatment under ASC 606 that differs from traditional lending income, adding close complexity.
-
-Citizens plans to hire more private wealth teams and open additional private banking offices, aiming to grow from seven to twelve private banking offices by end of 2026, with new offices in California, West Palm Beach, and Greenwich. The revenue-mix shift toward fee-based wealth income is a direct response to NIM pressure, and it demands finance-function investment in non-interest income forecasting models that most super-regional FP&A teams are not built for today.
-
-According to BCG, as much as eighty percent of FP&A work is still spent extracting and packaging data and performing simple calculations; agentic AI will move finance teams from producing reports to interpreting performance and advising the business. BCG argues that CFOs must treat agentic AI as a business transformation, not a software purchase. For bank CFOs specifically, that framing matters: if the spend is classified as a finance-transformation investment rather than a technology license, it survives budget compression in a way that a pure SaaS line item does not.
-
----
-
-### Contrarian Insight
-
-The obsession with the 50bp scenario may be doing CFOs a disservice. The more durable planning problem is not the December decision but what the minutes reveal about the structural inflation debate: the Fed does not expect inflation to return to its two percent target before 2028. That five-year miss on target changes the deposit repricing game entirely. Banks that have been modeling deposit beta normalization in 2027 on the assumption of cuts are now holding plans built on a premise the Fed itself has abandoned. The finance transformation implication is not the rate scenario but the planning-cycle architecture: annual budgets are structurally inadequate for a regime where the central bank's own forecast horizon for target attainment is two years beyond the planning horizon.
-
----
-
-### Client Conversation Hooks
-
-1. **The binary December scenario:** Your client's Q4 NII guidance assumes a single twenty-five basis point hike. What is the balance-sheet impact if fifty basis points lands on December ninth, and does the FP&A infrastructure support maintaining two parallel, structurally different funding-cost forecasts through January?
-
-2. **BlackLine/OpenAI as a procurement trigger:** SR 26-2 requires model inventory and governance documentation for every generative AI system in decision support. BlackLine's Finance Control Console explicitly addresses that requirement. Is your client's current close platform capable of meeting the same standard, and if not, is this partnership the event that forces a vendor conversation?
-
-3. **Citizens' wealth pivot as a finance-function design question:** Revenue-mix diversification toward fee-based wealth income is the structural response to NIM pressure across the super-regional cohort. Does your client's FP&A model have the non-interest income forecasting capability to manage that shift, or is it still primarily built around spread income?]]></description>
-      <itunes:summary>I now have strong, fresh, sourced material to build today&#x27;s episode. The genuinely new developments for November 19 are:
-
-1. **Waller&#x27;s 50bp ultimatum** (stated formally on CNBC November 18, breaking into full market attention today, November 19): a quarter-point hike in December requires a clear January signal; without it, 50bp is his preference. CME odds of 50bp rose from 3.1% to 7.3% overnight.
-2. **October FOMC minutes released November 18** (newly published, not covered before): nearly all participants endorsed further hikes; two officials open to more than 25bp in December; the October hold was a close call with dissents from Cook and Hammack.
-3. **BlackLine/OpenAI partnership** (announced November 17, breaking today): governed agentic AI for the Office of the CFO, a named vendor move not covered in prior episodes.
-4. **Vena 2026 FP&amp;A Impact Report**: 70% of CFOs/boards have mandated AI use; 37% expect agents to run more than half of FP&amp;A within 24 months; but 51% say ERP/CRM connectivity is moderate or limited.
-5. **Anaplan CFO-office agents** still not in GA as of November 2026, confirmed in fresh data.
-6. **KeyCorp/MMG investment** in multifamily real estate advisory — a commercial real estate franchise move with balance sheet implications.
-7. **Citizens private bank expansion** — a revenue-mix diversification play under rate pressure.
-8. **SR 26-2** (effective April 17, 2026): replaces SR 11-7, expanding model risk governance to generative AI, creating new CFO compliance workload.
-9. **M&amp;T Bank Q4 guidance** at mid-3.60s NIM assuming one December hike — a fresh cohort planning anchor.
-10. **Futures markets** now price the fed funds rate at approximately 4.3% by February and 4.7% by late 2027, per Street Stats data as of market close November 18.
-
----
-
-## Finance Pulse | Thursday, November 19, 2026
-
-**Bottom line: The overnight combination of hawkish October FOMC minutes and Governor Waller&#x27;s explicit 50bp ultimatum on CNBC has upgraded December ninth from a managed event to a genuine binary, forcing bank CFOs to price two materially different Q1 2027 planning scenarios simultaneously; and BlackLine&#x27;s OpenAI partnership, confirmed today, marks the first time a major bank controllership platform has embedded frontier-model agentic AI with an explicit governance layer, shifting the AI-in-finance debate from feasibility to procurement.**
-
----
-
-### Top Takeaways
-
-1. The October FOMC minutes, released November 18, reveal a 10-to-2 vote for a hold, with both dissents favoring an immediate hike; nearly all participants saw further rate increases as likely, and two were open to more than 25 basis points in December.
-2. Governor Waller has issued a public ultimatum: either 25bp in December with an unambiguous January signal, or 50bp in December. CME FedWatch odds of a half-point move rose from 3.1% to 7.3% overnight.
-3. BlackLine and OpenAI announced a formal partnership on November 17 to bring frontier agentic AI into the controllership and financial close process, with an explicit governance layer, the first vendor move of this kind aimed directly at bank controllers.
-4. M&amp;T Bank&#x27;s Q4 guidance anchors the super-regional cohort&#x27;s planning range: taxable-equivalent NII of one point eight three to one point eight five billion dollars and NIM in the mid-three-sixties, built on an assumption of one December hike.
-5. The Vena 2026 FP&amp;A Impact Report confirms the demand signal for finance AI is real but integration-constrained: 51% of finance professionals say their FP&amp;A tools have only moderate or limited connectivity to source systems.
-
----
-
-### Key Themes
-
-**Theme 1 (New): The 50bp tail risk has grown teeth.** Yesterday, 50bp was a footnote. Today it is a named scenario with a named advocate, a formal ultimatum framing, and a CME-priced probability that more than doubled overnight. This is not the same risk that appeared in prior episodes.
-
-**Theme 2 (Evolving): Basel III Endgame moves from comment to clock.** The OCC joined the FDIC in submitting rulemaking to OIRA on November 17, meaning both agencies are now in prepublication review simultaneously. The joint filing is new; the question for CFOs is now timing and capital redeployment math, not content.
-
-**Theme 3 (New): Agentic AI transitions from pilot to procurement in controllership.** The BlackLine/OpenAI partnership is not a roadmap item; it is a production integration with a governance console. This is the first time a tier-one close and reconciliation platform has shipped this combination. Banks that have been waiting for a trusted vendor to lead are now being handed a buying decision.
-
----
-
-### Banking Finance-Function Metrics
-
-The October FOMC minutes, released November 18, show the FOMC held rates steady at three point seven five to four percent in a ten-to-two vote; the two dissents came from Governors Lisa Cook and Beth Hammack, who favored an immediate twenty-five basis point hike. Nearly every policymaker agreed further rate hikes would likely be needed in the coming months, with two officials signaling a move larger than 25 basis points could be justified in December if inflation data disappoint.
-
-As of market close on November 18, futures markets are pricing the federal funds rate to rise to about four point three percent by February and reach roughly four point seven percent by late 2027. That two-scenario planning horizon, twenty-five basis points in December versus fifty, matters enormously for deposit repricing models. M&amp;T Bank has guided Q4 taxable-equivalent NII to one point eight three to one point eight five billion dollars and NIM in the mid-three-sixty range, assuming one rate hike in December, though CFO Daryl Bible acknowledged higher rates make the bank&#x27;s seventeen percent ROTCE target for 2027 more challenging.
-
-More than seventy percent of the components of core services in the Fed&#x27;s preferred PCE measure were running above three percent from a year earlier as of September, and Governor Bowman has estimated October core PCE will rise to three point three percent year-over-year when published on November twenty-fifth. That print becomes the decisive input for December ninth.
-
----
-
-### Regulatory Radar
-
-The Office of the Comptroller of the Currency submitted for administrative review joint agency rulemaking to lower capital requirements for banks of all sizes, moving the proposal one step closer to finalization, as confirmed November 17, 2026. The OCC submitted the rulemaking to the Office of Management and Budget for review, while simultaneously the FDIC submitted its own rulemaking for review. Both agencies are now in OIRA review at the same time, a configuration not seen in prior episodes.
-
-Based on the agencies&#x27; own estimates, Common Equity Tier 1 capital requirements would fall by roughly four point eight percent for the largest global systemically important banks, around five point two percent for regional banks in Category III and IV, and about seven point eight percent for community banks. Category III and IV banks, which include most of the super-regional cohort, can choose whether to adopt the Expanded Risk-Based Approach or continue under a revised Standardized Approach, giving mid-sized regional banks more flexibility than the largest GSIBs.
-
-For finance transformation implications: capital relief at Category III and IV banks creates room to redeploy into balance-sheet optimization and potentially M&amp;A, but the reporting rebuild for a new framework still requires finance-function investment regardless of direction.
-
-SR 26-2, effective April 17, 2026, replaced SR 11-7 as the governing standard for AI and machine learning model risk in banking, expanding coverage to generative AI systems used in decision support and operational workflows and creating new model inventory, validation, and documentation requirements for every CFO at a financial institution. This is the regulatory forcing function that makes every AI-in-finance pilot a compliance event.
-
----
-
-### AI in Finance
-
-**BlackLine/OpenAI: The governance breakthrough.** BlackLine, the Agentic Financial Operations Platform for the Office of the CFO, is bringing OpenAI frontier models to the BlackLine platform, shaping how agentic AI is applied across the Office of the CFO. BlackLine is integrating OpenAI frontier models into its platform to enable autonomous, audit-ready AI agents for complex accounting tasks. This allows finance teams to move from AI experimentation to daily reliance, using digital agents to handle high-volume work at scale while ensuring all AI activity is monitored, limited, and verified through BlackLine&#x27;s Finance Control Console.
-
-For bank controllers specifically, the Finance Control Console addresses the SR 26-2 model governance requirement. This is the CFO-agenda connection: a bank that deploys BlackLine&#x27;s agentic close can point its model risk team to a named governance layer. That changes the internal approval conversation.
-
-**Vendor landscape movement.** Anaplan announced its Agentic Enterprise on June 30, 2026, with CFO-office agents originally promised for October; as of November, it had not confirmed general availability. Workday introduced Adaptive Decision Intelligence in May 2026 for early adopters and extended Decision Intelligence to its HCM and Financials customers in October 2026. OneStream, by contrast, runs its SensibleAI Agents on the same unified data model as financial close and planning, so calculations come from deterministic financial logic rather than a probabilistic language model&#x27;s estimate. The OneStream versus BlackLine/OpenAI versus Anaplan (delayed) dynamic is exactly the kind of vendor comparison a bank finance transformation team needs to map before Q1 2027 budget approvals.
-
-**Demand is real; integration is the gap.** In Vena&#x27;s 2026 FP&amp;A Impact Report, surveying 431 finance professionals, seventy percent said their CFO or board has mandated AI use in finance, and thirty-seven percent expect AI agents to fully operate more than half of their FP&amp;A workflows within twenty-four months. Yet fifty-one percent say the connection between their FP&amp;A tools and source systems, such as ERP, CRM, and HRIS, is moderate or limited. For banks, replace ERP with core banking system and the integration gap becomes the primary deployment barrier, not governance or strategy.
-
-**LLM benchmark note.** Claude Fable 5.2 ranks first on the Vals AI Finance Agent benchmark at sixty-nine point four seven percent, with Anthropic&#x27;s model leading on deep reasoning and long-form analytical quality; Google&#x27;s Gemini 4 Argon is currently priced at an introductory two dollars per million input tokens through November 30, 2026, rising to four dollars on December first. Bank finance teams building in-house finance agents need to factor that pricing shift into Q4 budget models.
-
----
-
-### CFO Agenda, FP&amp;A, and Transformation Signals
-
-The 50bp tail risk introduced a new planning design requirement: bank CFOs cannot build a single Q1 2027 NII model and call it done. Governor Waller said the FOMC should consider raising its benchmark rate by 50 basis points at the December eighth to ninth meeting; a 25bp increase could be sufficient only if the Fed clearly signaled another hike in January; if policymakers are unwilling to provide that forward guidance, he believes 50bp in December is the answer. The planning implication: two structurally different funding cost trajectories require two maintained forecast versions, not a single base case with a sensitivity toggle.
-
-KeyCorp&#x27;s investment in MMG is expected to strengthen its commercial real estate franchise by integrating investment-sales advisory and financing capabilities, allowing the bank to deepen client relationships and participate in a broader range of multifamily real estate transactions. For the finance function, a commercial real estate advisory bolt-on requires revenue recognition treatment under ASC 606 that differs from traditional lending income, adding close complexity.
-
-Citizens plans to hire more private wealth teams and open additional private banking offices, aiming to grow from seven to twelve private banking offices by end of 2026, with new offices in California, West Palm Beach, and Greenwich. The revenue-mix shift toward fee-based wealth income is a direct response to NIM pressure, and it demands finance-function investment in non-interest income forecasting models that most super-regional FP&amp;A teams are not built for today.
-
-According to BCG, as much as eighty percent of FP&amp;A work is still spent extracting and packaging data and performing simple calculations; agentic AI will move finance teams from producing reports to interpreting performance and advising the business. BCG argues that CFOs must treat agentic AI as a business transformation, not a software purchase. For bank CFOs specifically, that framing matters: if the spend is classified as a finance-transformation investment rather than a technology license, it survives budget compression in a way that a pure SaaS line item does not.
-
----
-
-### Contrarian Insight
-
-The obsession with the 50bp scenario may be doing CFOs a disservice. The more durable planning problem is not the December decision but what the minutes reveal about the structural inflation debate: the Fed does not expect inflation to return to its two percent target before 2028. That five-year miss on target changes the deposit repricing game entirely. Banks that have been modeling deposit beta normalization in 2027 on the assumption of cuts are now holding plans built on a premise the Fed itself has abandoned. The finance transformation implication is not the rate scenario but the planning-cycle architecture: annual budgets are structurally inadequate for a regime where the central bank&#x27;s own forecast horizon for target attainment is two years beyond the planning horizon.
-
----
-
-### Client Conversation Hooks
-
-1. **The binary December scenario:** Your client&#x27;s Q4 NII guidance assumes a single twenty-five basis point hike. What is the balance-sheet impact if fifty basis points lands on December ninth, and does the FP&amp;A infrastructure support maintaining two parallel, structurally different funding-cost forecasts through January?
-
-2. **BlackLine/OpenAI as a procurement trigger:** SR 26-2 requires model inventory and governance documentation for every generative AI system in decision support. BlackLine&#x27;s Finance Control Console explicitly addresses that requirement. Is your client&#x27;s current close platform capable of meeting the same standard, and if not, is this partnership the event that forces a vendor conversation?
-
-3. **Citizens&#x27; wealth pivot as a finance-function design question:** Revenue-mix diversification toward fee-based wealth income is the structural response to NIM pressure across the super-regional cohort. Does your client&#x27;s FP&amp;A model have the non-interest income forecasting capability to manage that shift, or is it still primarily built around spread income?</itunes:summary>
-      <pubDate>Thu, 19 Nov 2026 04:52:09 -0500</pubDate>
-      <enclosure url="https://shawnmascia.github.io/Finance-Pulse/episodes/2026-11-19.mp3" length="6895148" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-19.mp3</guid>
-      <itunes:duration>7:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
